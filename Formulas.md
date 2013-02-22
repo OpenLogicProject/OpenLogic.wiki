@@ -1,0 +1,1 @@
+open-logic.sty provides ! as an active character in formulas. !A, !B, !C etc. can be used to typeset \phi, \psi, \chi or A, B, C as per package option greekformulas.
