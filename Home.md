@@ -1,4 +1,4 @@
-The Open Logic Project is (so far only a nascent attempt at) an open-source, collaborative textbook of formal (meta)logic and formal methods for philosophers, starting at an intermediate level (i.e., after an introductory formal logic course).  If successful, it will be possible to use stock or modified versions of the text for free under a Creative Commons license.
+The Open Logic Project is (so far only a nascent attempt at) an open-source, collaborative textbook of formal (meta)logic and formal methods for philosophers, starting at an intermediate level (i.e., after an introductory formal logic course).  If successful, it will be possible to use stock or modified versions of the text for free under a Creative Commons [[license]].
 
 It will have the following features:
 
