@@ -6,9 +6,9 @@ On Linux
 * Open a terminal window
 * mkdir texmf/tex/latex
 * cd texmf/tex/latex
-* ln -s <path to open-logic>
+* ln -s (path to open-logic)
 
 On Mac OS
 * Open a terminal window
 * cd ~/Library/texmf/tex/latex/
-* ln -s <path to open-logic>
+* ln -s (path to open-logic)
