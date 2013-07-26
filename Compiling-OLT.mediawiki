@@ -1,0 +1,14 @@
+[[Sections]], [[chapters]], [[parts]], and the entire text can each be compiled separately.  This is accomplished by using the [subfile] package. Each section source file, as well as the source files to compile chapters and parts do not have a separate preamble, but refer to open-logic-section.tex, open-logic-chapter.tex,and open-logic-part.tex, respectively, files that live in the top level directory.
+
+To compile the files, your latex installation has to find the files in the top level directory.  
+
+On Linux
+* Open a terminal window
+* mkdir texmf/tex/latex
+* cd texmf/tex/latex
+* ln -s <path to open-logic>
+
+On Mac OS
+* Open a terminal window
+* cd ~/Library/texmf/tex/latex/
+* ln -s <path to open-logic>
