@@ -7,3 +7,5 @@ The download may also be obtained there. You will want to have a GitHub account 
 Once you have Git installed, you can download the OLT [[LaTex]] source using
 
     git clone https://github.com/OpenLogicProject/OpenLogic.git
+
+If you plan to make additions or improvements to the code which you'd like to contribute to the project, you should first fork the OLP repository and then clone it, as described under [[Contributing]].
