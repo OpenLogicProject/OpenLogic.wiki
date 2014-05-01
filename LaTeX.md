@@ -3,3 +3,5 @@ The Open Logic project uses the typesetting system LaTeX.  If you're the type of
 * [[The LaTeX Project|http://www.latex-project.org/]]
 * [[LaTeX for Philosophers|http://www.ucalgary.ca/rzach/blog/2013/11/latex-for-philosophers.html]]
 * [[LaTeX for Logicians|http://www.logicmatters.net/latex-for-logicians/]]
+
+LaTeX is free, runs on basically every type of computer, and is open source itself.  The system it's based on, TeX, was designed specifically for mathematical typesetting.
