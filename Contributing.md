@@ -1,4 +1,21 @@
-We use the "fork & pull" model of contribution.  This makes it easy for the editors to maintain the integrity and quality of project, but also for contributors to add,change, and test content or code, and then nominate it for inclusion in the official repository of the Open Logic text.
+## What and how to help out
+
+You can contribute to OLP in a number of ways:
+* Provide feedback (requests, suggestions for improvement, typos)
+* Improve existing content
+* Contribute new content
+    - Homework problems
+    - Examples
+    - Additional sections in existing topics
+    - Additional/alternative explanations
+    - Entirely new topics to cover
+To provide feedback, please [[file an issue|https://github.com/OpenLogicProject/OpenLogic/issues]]. We welcome suggestions for what to cover, how to cover it, what functionality to provide, as well as being alerted to mistakes!
+
+The preferred method for improving existing code or contributing new code is via a pull request (see below).  If that seems like too much hassle, you can also file an issue with your code attached as a [[LaTeX]] file.  The closer it is to our coding conventions, the more likely it is to be included in the project.
+
+## Fork and Pull
+
+We use the "fork & pull" model of contribution.  In order to use it, you will have to [[use Git|Installing and Using Git]] yourself. In this model of contribution, you work on your own copy of the OLP texts (your "fork").  Git helps you keep your fork synchronized with changes in the official OLP version, but allows you to add things or make changes.  When you're happy with your changes, you can send a "pull request", which essentially says "Hey, I've made some changes to a copy of your stuff, have a look, and incorporate those changes into your version if you like them". This makes it easy for the editors to maintain the integrity and quality of project, but also for contributors to add, change, and test content or code, and then nominate it for inclusion in the official repository of the Open Logic text.
 
 ### Fork the Repository
 
@@ -6,11 +23,11 @@ If you're logged in to Github and looking at the main [[OLP repository page| htt
 
 ### Clone your Fork
 
-The repository view of your clone of OLP has a form field containing the clone URL of your fork. Copy this URL (it'll be something like https://github.com/yourgitubid/OpenLogic.git).  Using this URL, you can clone your forked repository on your home machine with the command
+The repository view of your fork of OLP has a form field containing the clone URL of your fork. Copy this URL (it'll be something like https://github.com/yourgitubid/OpenLogic.git).  Using this URL, you can "clone" your forked repository on your home machine with the command
 
     git clone https://github.com/yourgitubid/OpenLogic.git
 
-You should also tell your local git repository where you forked from. Do this with the command
+You should also tell your local git repository where you forked OLP from. Do this with the command
 
     git remote add upstream https://github.com/OpenLogicProject/OpenLogic
 
