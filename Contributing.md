@@ -1,4 +1,4 @@
-## What and how to help out
+## How to Help Out
 
 You can contribute to OLP in a number of ways:
 * Provide feedback (requests, suggestions for improvement, typos)
