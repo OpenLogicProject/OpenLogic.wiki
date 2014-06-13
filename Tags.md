@@ -1,1 +1,1 @@
-Tags are defined in [open-logic-config.sty](https://github.com/OpenLogicProject/OpenLogic/blob/master/open-logic-config.sty). 
+Tags are defined in the [[configuration file]]. 
