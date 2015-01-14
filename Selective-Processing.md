@@ -4,7 +4,7 @@ All environments take a taglist as a special optional argument, e.g.,
 ```
 \begin<math>{ex} ... \end{ex}
 ```
-can be used to include an example which will print iff the tag "math" is active.
+can be used to include an example which will print iff the tag "math" is active. [Note: this does not work for environments that are deferred, e.g., problems. SUrround the environment in an `\iftag` command instead; see below.]
 
 To include a (short) piece of text depending on whether at least one of a list of tags is active or not, use
 ```
