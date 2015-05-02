@@ -9,6 +9,7 @@ You can contribute to OLP in a number of ways:
     - Additional sections in existing topics
     - Additional/alternative explanations
     - Entirely new topics to cover
+
 To provide feedback, please [[file an issue|https://github.com/OpenLogicProject/OpenLogic/issues]]. We welcome suggestions for what to cover, how to cover it, what functionality to provide, as well as being alerted to mistakes!
 
 The preferred method for improving existing code or contributing new code is via a pull request (see below).  If that seems like too much hassle, you can also file an issue with your code attached as a [[LaTeX]] file.  The closer it is to our coding conventions, the more likely it is to be included in the project.
