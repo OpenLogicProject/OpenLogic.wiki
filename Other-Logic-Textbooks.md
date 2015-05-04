@@ -26,3 +26,5 @@
 - Gary Hardegree, [Set Theory](http://people.umass.edu/gmhwww/595t/text.htm)
 
 "Free" means: can be downloaded for free. "Open" means: available under an open license, i.e., modification and distribution is permitted. "Open source" means the source files from which PDFs can be produced are available.
+
+See also the [tracking issue #41](https://github.com/OpenLogicProject/OpenLogic/issues/41) for possible inclusion of materials already freely available.
