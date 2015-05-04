@@ -8,6 +8,7 @@
 ### Not Open
 
 - Johan van Benthem, Hans van Ditmarsch, Jan van Eijck, Jan Jaspars, [Logic in Action](http://www.logicinaction.org/)
+- [Josh Dever](https://sites.google.com/site/joshdeverphilosophy/), [Get Rational With These Four Weird Tricks!](https://www.dropbox.com/sh/8sf1tvfgg8ujn5j/AABjtx9Za-qFuj60imWns26sa?dl=0)
 - Gary Hardegree, [Symbolic Logic: A First Course](http://courses.umass.edu/phil110-gmh/MAIN/IHome-5.htm)
 - Gary Hardegree, [Symbolic Logic: A Second Course](http://courses.umass.edu/phil310-gmh/MAIN/IHome-4.htm) 
 - John Slaney, [The Logic Notes](http://users.cecs.anu.edu.au/~jks/Logic.html) 
@@ -21,7 +22,6 @@
 
 ### Not Open
 
-- [Josh Dever](https://sites.google.com/site/joshdeverphilosophy/), [Get Rational With These Four Weird Tricks!](https://www.dropbox.com/sh/8sf1tvfgg8ujn5j/AABjtx9Za-qFuj60imWns26sa?dl=0)
 - Gary Hardegree, [Introduction to Metalogic](http://people.umass.edu/gmhwww/513/text.htm)
 - Gary Hardegree, [Modal Logic](http://courses.umass.edu/phil511-gmh/)
 - Gary Hardegree, [Compositional Semantics](http://courses.umass.edu/phil595s-gmh/text.htm)
