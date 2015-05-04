@@ -3,6 +3,7 @@
 ### Open
 
 - P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (CC-BY-SA 3.0, open source)
+- Jonathan Lofits, [Lorain County Remix](http://forallxremix.org/) -- based on above, CC-BY-SA
 
 ### Not Open
 
