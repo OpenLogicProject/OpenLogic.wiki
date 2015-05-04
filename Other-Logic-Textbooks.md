@@ -5,7 +5,7 @@
 - P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (CC-BY-SA 3.0, open source)
 - Jonathan Lofits, [Lorain County Remix](http://forallxremix.org/) -- based on above, CC-BY-SA
 
-### Not Open
+### Free, Not Open
 
 - Johan van Benthem, Hans van Ditmarsch, Jan van Eijck, Jan Jaspars, [Logic in Action](http://www.logicinaction.org/)
 - [Josh Dever](https://sites.google.com/site/joshdeverphilosophy/), [Get Rational With These Four Weird Tricks!](https://www.dropbox.com/sh/8sf1tvfgg8ujn5j/AABjtx9Za-qFuj60imWns26sa?dl=0)
@@ -20,7 +20,7 @@
 
 - Open Logic Project, [The Open Logic Text](http://openlogicproject.org/) (CC-BY 4.0, open source)
 
-### Not Open
+### Free, Not Open
 
 - Gary Hardegree, [Introduction to Metalogic](http://people.umass.edu/gmhwww/513/text.htm)
 - Gary Hardegree, [Modal Logic](http://courses.umass.edu/phil511-gmh/)
