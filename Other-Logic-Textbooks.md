@@ -21,6 +21,7 @@
 
 ### Not Open
 
+- [Josh Dever](https://sites.google.com/site/joshdeverphilosophy/), [Get Rational With These Four Weird Tricks!](https://www.dropbox.com/sh/8sf1tvfgg8ujn5j/AABjtx9Za-qFuj60imWns26sa?dl=0)
 - Gary Hardegree, [Introduction to Metalogic](http://people.umass.edu/gmhwww/513/text.htm)
 - Gary Hardegree, [Modal Logic](http://courses.umass.edu/phil511-gmh/)
 - Gary Hardegree, [Compositional Semantics](http://courses.umass.edu/phil595s-gmh/text.htm)
