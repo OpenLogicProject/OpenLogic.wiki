@@ -4,6 +4,8 @@
 
 - P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (CC-BY-SA 3.0, open source)
 - Jonathan Lofits, [Lorain County Remix](http://forallxremix.org/) -- based on above, CC-BY-SA
+- Matthias Felleisen, Phokion Kolaitis, Ian Barland, John Greiner, and Moshe Vardi, [Intro to Logic](http://cnx.org/contents/383d4b87-2d7b-454e-99fe-2eaa43eae8ff@20.20:28/Intro_to_Logic) (CC-BY 1.0)
+
 
 ### Free, Not Open
 
@@ -13,6 +15,8 @@
 - Gary Hardegree, [Symbolic Logic: A Second Course](http://courses.umass.edu/phil310-gmh/MAIN/IHome-4.htm) 
 - John Slaney, [The Logic Notes](http://users.cecs.anu.edu.au/~jks/Logic.html) 
 - John Slaney, [Logic for Fun](http://l4f.cecs.anu.edu.au/)
+- J. David Velleman, [blogic](http://www.nyu.edu/classes/velleman/blogic/) (online, interactive)
+- Stefan Waner and Steven R. Costenoble, [Introduction to Logic](http://www.zweigmedia.com/RealWorld/logic/logicintro.html)
 
 ## Advanced Texts 
 
