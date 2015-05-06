@@ -26,6 +26,7 @@
 - Gary Hardegree, [Modal Logic](http://courses.umass.edu/phil511-gmh/)
 - Gary Hardegree, [Compositional Semantics](http://courses.umass.edu/phil595s-gmh/text.htm)
 - Gary Hardegree, [Set Theory](http://people.umass.edu/gmhwww/595t/text.htm)
+- Tony Roy, [Symbolic Logic](http://rocket.csusb.edu/~troy/int-ml.htm)
 
 "Free" means: can be downloaded for free. "Open" means: available under an open license, i.e., modification and distribution is permitted. "Open source" means the source files from which PDFs can be produced are available.
 
