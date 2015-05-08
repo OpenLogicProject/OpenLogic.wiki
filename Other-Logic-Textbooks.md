@@ -13,12 +13,17 @@
 - [Josh Dever](https://sites.google.com/site/joshdeverphilosophy/), [Get Rational With These Four Weird Tricks!](https://www.dropbox.com/sh/8sf1tvfgg8ujn5j/AABjtx9Za-qFuj60imWns26sa?dl=0)
 - Gary Hardegree, [Symbolic Logic: A First Course](http://courses.umass.edu/phil110-gmh/MAIN/IHome-5.htm)
 - Gary Hardegree, [Symbolic Logic: A Second Course](http://courses.umass.edu/phil310-gmh/MAIN/IHome-4.htm) 
-- Howard Pospesel and David Marans, [Arguments: Deductive Logic Exercises](http://arguments.dss.ucdavis.edu/) (1978) 
 - John Slaney, [The Logic Notes](http://users.cecs.anu.edu.au/~jks/Logic.html) 
 - John Slaney, [Logic for Fun](http://l4f.cecs.anu.edu.au/)
-- Paul Teller, [A Modern Formal Logic Primer](http://tellerprimer.ucdavis.edu/)
 - J. David Velleman, [blogic](http://www.nyu.edu/classes/velleman/blogic/) (online, interactive)
 - Stefan Waner and Steven R. Costenoble, [Introduction to Logic](http://www.zweigmedia.com/RealWorld/logic/logicintro.html)
+
+### Commercial Texts now Free
+
+- Howard Pospesel and David Marans, [Arguments: Deductive Logic Exercises](http://arguments.dss.ucdavis.edu/) (2nd ed, 1978, Prentice Hall) 
+- Paul Teller, [A Modern Formal Logic Primer](http://tellerprimer.ucdavis.edu/) (1989, Prentice Hall)
+
+
 
 ## Advanced Texts 
 
