@@ -16,6 +16,7 @@
 - Howard Pospesel and David Marans, [Arguments: Deductive Logic Exercises](http://arguments.dss.ucdavis.edu/) (1978) 
 - John Slaney, [The Logic Notes](http://users.cecs.anu.edu.au/~jks/Logic.html) 
 - John Slaney, [Logic for Fun](http://l4f.cecs.anu.edu.au/)
+- Paul Teller, [A Modern Formal Logic Primer](http://tellerprimer.ucdavis.edu/)
 - J. David Velleman, [blogic](http://www.nyu.edu/classes/velleman/blogic/) (online, interactive)
 - Stefan Waner and Steven R. Costenoble, [Introduction to Logic](http://www.zweigmedia.com/RealWorld/logic/logicintro.html)
 
