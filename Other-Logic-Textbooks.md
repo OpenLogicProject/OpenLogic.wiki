@@ -13,6 +13,7 @@
 - [Josh Dever](https://sites.google.com/site/joshdeverphilosophy/), [Get Rational With These Four Weird Tricks!](https://www.dropbox.com/sh/8sf1tvfgg8ujn5j/AABjtx9Za-qFuj60imWns26sa?dl=0)
 - Gary Hardegree, [Symbolic Logic: A First Course](http://courses.umass.edu/phil110-gmh/MAIN/IHome-5.htm)
 - Gary Hardegree, [Symbolic Logic: A Second Course](http://courses.umass.edu/phil310-gmh/MAIN/IHome-4.htm) 
+- Howard Pospesel and David Marans, [Arguments: Deductive Logic Exercises](http://arguments.dss.ucdavis.edu/) (1978) 
 - John Slaney, [The Logic Notes](http://users.cecs.anu.edu.au/~jks/Logic.html) 
 - John Slaney, [Logic for Fun](http://l4f.cecs.anu.edu.au/)
 - J. David Velleman, [blogic](http://www.nyu.edu/classes/velleman/blogic/) (online, interactive)
