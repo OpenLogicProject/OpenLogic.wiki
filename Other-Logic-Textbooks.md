@@ -41,6 +41,10 @@
 - Tony Roy, [Symbolic Logic](http://rocket.csusb.edu/~troy/int-ml.htm)
 - Stephen G. Simpson, [Lecture notes](http://www.personal.psu.edu/t20/notes/) on foundations, model theory, incompleteness, undecidability.
 
+## Other
+
+- Kai von Fintel, Irene Heim, [Intensional Semantics](http://dspace.mit.edu/bitstream/handle/1721.1/53741/24-973Spring-2005/OcwWeb/Linguistics-and-Philosophy/24-973Spring-2005/LectureNotes/index.htm) (CC-BY-NC-SA 3.0)
+
 "Free" means: can be downloaded for free. "Open" means: available under an open license, i.e., modification and distribution is permitted. "Open source" means the source files from which PDFs can be produced are available.
 
 See also the [tracking issue #41](https://github.com/OpenLogicProject/OpenLogic/issues/41) for possible inclusion of materials already freely available.
