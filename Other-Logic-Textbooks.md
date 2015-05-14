@@ -11,6 +11,7 @@
 
 - Johan van Benthem, Hans van Ditmarsch, Jan van Eijck, Jan Jaspars, [Logic in Action](http://www.logicinaction.org/)
 - [Josh Dever](https://sites.google.com/site/joshdeverphilosophy/), [Get Rational With These Four Weird Tricks!](https://www.dropbox.com/sh/8sf1tvfgg8ujn5j/AABjtx9Za-qFuj60imWns26sa?dl=0)
+- Anthony Eagle, [Elements of Deductive Logic](http://philpapers.org/rec/EAGEOD)
 - Gary Hardegree, [Symbolic Logic: A First Course](http://courses.umass.edu/phil110-gmh/MAIN/IHome-5.htm)
 - Gary Hardegree, [Symbolic Logic: A Second Course](http://courses.umass.edu/phil310-gmh/MAIN/IHome-4.htm) 
 - John Slaney, [The Logic Notes](http://users.cecs.anu.edu.au/~jks/Logic.html) 
