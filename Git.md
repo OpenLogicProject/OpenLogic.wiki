@@ -1,3 +1,5 @@
+Git is a revision control system, and the Open Logic Project is hosted on the Git server [GitHub](http://github.com/).
+
 A basic introduction to Git for non-programmers is:
 
 [Git for Philosophers](https://github.com/rzach/git4phi/blob/master/git4phi.md)
