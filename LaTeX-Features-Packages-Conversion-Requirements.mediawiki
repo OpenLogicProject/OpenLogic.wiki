@@ -31,7 +31,14 @@ Some features of the OLP will be most easily dealt with by pre-processing. For i
 | ?
 | ?
 | ?
-| proofs.sty could be an alternative.
+| could switch to proofs.sty as an alternative.
+|-
+| tikz
+| diagrams of various sorts
+| ?
+| ?
+| ?
+| question will mainly be: how nice are the pictures the tools produce?
 |-
 | xparse
 | make new commands with flexible optional arguments
