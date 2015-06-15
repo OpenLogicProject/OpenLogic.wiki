@@ -1,3 +1,7 @@
+To determine which tool is best suited for converting OLP to other formats (esp ebook), it's crucial to determine a) which tools support how may of the packages OLP uses and b) how easy/hard it would be to expand these tools to cover the functionality needed
+
+Some features of the OLP will be most easily dealt with by pre-processing. For instance, instead of fiddling with a conversion tool to dal with `!A` for formulas, replace these by, e.g., `\formula{A}` or directly by the output token, e.g., `A` or `\phi`.  The same goes for `!!{formula}`` etc.
+
 == LaTeX Packages Used/Supported ==
 
 {|
@@ -77,4 +81,11 @@
 | ?
 | ?
 | not yet used. support may influence choice.
+|-
+| subfiles
+| importing texts, allowing sections to be easily compiled alone
+| ?
+| ? 
+| ? 
+|
 |}
