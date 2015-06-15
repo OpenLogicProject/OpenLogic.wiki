@@ -32,7 +32,7 @@ Pandoc
 LaTeXML
 -------
 
-[LaTeXML(http://dlmf.nist.gov/LaTeXML/) was developed specifically for the purpose of converting LaTeX math to other formats. It does this reasonably well, and is a mature technology. The documentation is good, and the converter is extensible, allowing us to add support for new packages. The software will probably be available for some time. The downside is that the whole thing is written in Perl, which is notoriously unreadable and difficult to maintain. Extending the system involves writing "bindings" for each package one wants to support, which tell the converter how to treat each new macro.
+[LaTeXML](http://dlmf.nist.gov/LaTeXML/) was developed specifically for the purpose of converting LaTeX math to other formats. It does this reasonably well, and is a mature technology. The documentation is good, and the converter is extensible, allowing us to add support for new packages. The software will probably be available for some time. The downside is that the whole thing is written in Perl, which is notoriously unreadable and difficult to maintain. Extending the system involves writing "bindings" for each package one wants to support, which tell the converter how to treat each new macro.
 
 Hevea
 -----
