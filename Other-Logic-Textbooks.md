@@ -9,7 +9,7 @@
 
 ### Free, Not Open
 
-- Nuel Belnap, [notes on the Art of Logic](http://www.pitt.edu/~belnap/nal.pdf)
+- Nuel Belnap, [Notes on the Art of Logic](http://www.pitt.edu/~belnap/nal.pdf)
 - Johan van Benthem, Hans van Ditmarsch, Jan van Eijck, Jan Jaspars, [Logic in Action](http://www.logicinaction.org/)
 - [Josh Dever](https://sites.google.com/site/joshdeverphilosophy/), [Get Rational With These Four Weird Tricks!](https://www.dropbox.com/sh/8sf1tvfgg8ujn5j/AABjtx9Za-qFuj60imWns26sa?dl=0)
 - Antony Eagle, [Elements of Deductive Logic](http://philpapers.org/rec/EAGEOD)
