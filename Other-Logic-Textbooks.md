@@ -9,6 +9,7 @@
 
 ### Free, Not Open
 
+- Nuel Belnap, [notes on the Art of Logic](http://www.pitt.edu/~belnap/nal.pdf)
 - Johan van Benthem, Hans van Ditmarsch, Jan van Eijck, Jan Jaspars, [Logic in Action](http://www.logicinaction.org/)
 - [Josh Dever](https://sites.google.com/site/joshdeverphilosophy/), [Get Rational With These Four Weird Tricks!](https://www.dropbox.com/sh/8sf1tvfgg8ujn5j/AABjtx9Za-qFuj60imWns26sa?dl=0)
 - Antony Eagle, [Elements of Deductive Logic](http://philpapers.org/rec/EAGEOD)
@@ -35,6 +36,7 @@
 
 ### Free, Not Open
 
+- Nuel Belnap, [Notes on the Science of Logic](http://www.pitt.edu/~belnap/nsl.pdf)
 - Gary Hardegree, [Introduction to Metalogic](http://people.umass.edu/gmhwww/513/text.htm)
 - Gary Hardegree, [Modal Logic](http://courses.umass.edu/phil511-gmh/)
 - Gary Hardegree, [Compositional Semantics](http://courses.umass.edu/phil595s-gmh/text.htm)
