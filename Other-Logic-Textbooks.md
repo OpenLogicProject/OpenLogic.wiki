@@ -41,6 +41,7 @@
 - Gary Hardegree, [Modal Logic](http://courses.umass.edu/phil511-gmh/)
 - Gary Hardegree, [Compositional Semantics](http://courses.umass.edu/phil595s-gmh/text.htm)
 - Gary Hardegree, [Set Theory](http://people.umass.edu/gmhwww/595t/text.htm)
+- Jeff Paris, [A Short Course in Predicate Logic](http://bookboon.com/en/a-short-course-in-predicate-logic-ebook)
 - Tony Roy, [Symbolic Logic: An Accessible Introduction to Serious Mathematical Logic, vol. II](http://rocket.csusb.edu/~troy/int-ml.htm)
 - Stephen G. Simpson, [Lecture notes](http://www.personal.psu.edu/t20/notes/) on foundations, model theory, incompleteness, undecidability.
 
