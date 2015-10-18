@@ -2,6 +2,7 @@
 
 ### Open
 
+- Antony Eagle, [Elements of Deductive Logic](http://philpapers.org/rec/EAGEOD), [GitHub source code](https://github.com/antonyeagle/edl)
 - P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (CC-BY-SA 3.0, open source)
 - Jonathan Lofits, [Lorain County Remix](http://forallxremix.org/) -- based on above (CC-BY-SA 3.0)
 - Matthias Felleisen, Phokion Kolaitis, Ian Barland, John Greiner, and Moshe Vardi, [Intro to Logic](http://cnx.org/contents/383d4b87-2d7b-454e-99fe-2eaa43eae8ff@20.20:28/Intro_to_Logic) (CC-BY 1.0)
@@ -12,7 +13,6 @@
 - Nuel Belnap, [Notes on the Art of Logic](http://www.pitt.edu/~belnap/nal.pdf)
 - Johan van Benthem, Hans van Ditmarsch, Jan van Eijck, Jan Jaspars, [Logic in Action](http://www.logicinaction.org/)
 - [Josh Dever](https://sites.google.com/site/joshdeverphilosophy/), [Get Rational With These Four Weird Tricks!](https://www.dropbox.com/sh/8sf1tvfgg8ujn5j/AABjtx9Za-qFuj60imWns26sa?dl=0)
-- Antony Eagle, [Elements of Deductive Logic](http://philpapers.org/rec/EAGEOD)
 - Gary Hardegree, [Symbolic Logic: A First Course](http://courses.umass.edu/phil110-gmh/MAIN/IHome-5.htm)
 - Gary Hardegree, [Symbolic Logic: A Second Course](http://courses.umass.edu/phil310-gmh/MAIN/IHome-4.htm) 
 - Tony Roy, [Symbolic Logic: An Accessible Introduction to Serious Mathematical Logic, vol. I](http://rocket.csusb.edu/~troy/int-ml.htm)
