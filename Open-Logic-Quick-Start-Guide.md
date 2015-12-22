@@ -91,6 +91,6 @@ instead. To typeset the (configurable) plural form of a token word, type
 
 and to typeset the token word with a (configurable) article, type
 
-    !!a{forumla}
+    !!a{formula}
 
 The complete list of tokenized words and instructions for customizing tokens can be found in the configuration file `open-logic-config.tex`
