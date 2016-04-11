@@ -35,6 +35,8 @@
 
 - Open Logic Project, [The Open Logic Text](http://openlogicproject.org/) (CC-BY 4.0, open source)
 
+- Tim Button, [Metatheory](http://people.ds.cam.ac.uk/tecb2/metatheory.shtml) (CC-BY-SA 3.0, open source)
+
 ### Free, Not Open
 
 - Nuel Belnap, [Notes on the Science of Logic](http://www.pitt.edu/~belnap/nsl.pdf)
