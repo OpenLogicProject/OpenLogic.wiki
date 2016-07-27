@@ -2,6 +2,7 @@
 
 ### Open
 
+- Craig DeLancey, [A Concise Introduction to Logic](http://pressbooks.opensuny.org/concise-introduction-to-logic/) (CC-BY-SA 4.0)
 - Antony Eagle, [Elements of Deductive Logic](http://philpapers.org/rec/EAGEOD), [GitHub source code](https://github.com/antonyeagle/edl)
 - P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (CC-BY-SA 3.0, open source), with derivatives:
   - J. Robert Loftis, [forall x: Lorain County Remix](http://forallxremix.org/) (CC-BY-SA 3.0)
