@@ -52,6 +52,7 @@
 ## Other
 
 - Kai von Fintel, Irene Heim, [Intensional Semantics](http://dspace.mit.edu/bitstream/handle/1721.1/53741/24-973Spring-2005/OcwWeb/Linguistics-and-Philosophy/24-973Spring-2005/LectureNotes/index.htm) (CC-BY-NC-SA 3.0)
+- Steve Yablo, [Modal Logic](https://ocw.mit.edu/courses/linguistics-and-philosophy/24-244-modal-logic-spring-2015/lecture-notes/) (CC-BY-NC-SA 3.0)
 
 "Free" means: can be downloaded for free. "Open" means: available under an open license, i.e., modification and distribution is permitted. "Open source" means the source files from which PDFs can be produced are available.
 
