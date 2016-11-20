@@ -34,8 +34,8 @@
 
 ### Open
 
-- Open Logic Project, [The Open Logic Text](http://openlogicproject.org/) (CC-BY 4.0, open source)
-
+- Open Logic Project, [The Open Logic Text](http://openlogicproject.org/) (CC-BY 4.0, open source), with derivatives:
+  - Richard Zach, [Sets, Logic, Computation](https://github.com/rzach/phil379) (CC-BY 4.0, open source)
 - Tim Button, [Metatheory](http://people.ds.cam.ac.uk/tecb2/metatheory.shtml) (CC-BY-SA 3.0, open source)
 
 ### Free, Not Open
