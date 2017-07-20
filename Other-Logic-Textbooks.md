@@ -6,7 +6,7 @@
 - Antony Eagle, [Elements of Deductive Logic](http://philpapers.org/rec/EAGEOD), [GitHub source code](https://github.com/antonyeagle/edl) (CC-BY-SA 4.0)
 - P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (CC-BY-SA 3.0, open source), with derivatives:
   - Tim Button, [forall x: Cambridge](http://people.ds.cam.ac.uk/tecb2/forallx.shtml) (CC-BY-SA 3.0), with derivatives:
-    - Anthony Eagle, [forall x: Adelaide](http://antonyeagle.org/pdfs/forallxadl.pdf) (CC-BY-SA 3.0) [Source code ZIP](http://antonyeagle.org/pdfs/forallxadl-source.zip)
+    - Antony Eagle, [forall x: Adelaide](http://antonyeagle.org/pdfs/forallxadl.pdf) (CC-BY-SA 3.0) [Source code ZIP](http://antonyeagle.org/pdfs/forallxadl-source.zip)
     - Aaron Thomas-Bolduc, Richard Zach, [forall x: Calgary](http://people.ucalgary.ca/%7Erzach/static/forallx/) (CC BY-SA 4.0; also includes chapter on truth-functional completeness from Button's 'Metalogic'), [GitHub source code](https://github.com/rzach/forallx-yyc)
     - [Proof checker](https://the21stcenturymonads.net/forallx/) for forall x: Cambridge and derivatives by Kevin Klement
   - Edward Elliot, [forall x: Leeds](http://www.edwardjrelliott.com/uploads/7/4/4/7/74475147/forallx_leeds.pdf) (CC BY-SA 3.0; also includes chapters on probability theory), [Source code Zip](http://www.edwardjrelliott.com/uploads/7/4/4/7/74475147/v.1.3.2.7z) 
