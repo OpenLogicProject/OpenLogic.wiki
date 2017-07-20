@@ -5,8 +5,13 @@
 - Craig DeLancey, [A Concise Introduction to Logic](http://pressbooks.opensuny.org/concise-introduction-to-logic/) (CC-BY-SA 4.0)
 - Antony Eagle, [Elements of Deductive Logic](http://philpapers.org/rec/EAGEOD), [GitHub source code](https://github.com/antonyeagle/edl) (CC-BY-SA 4.0)
 - P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (CC-BY-SA 3.0, open source), with derivatives:
-  - J. Robert Loftis and Cathal Woods, [forall x: Lorain County Remix](http://forallxremix.org/), [GitHub source code](https://github.com/rob-helpy-chalk/openintroduction) (CC-BY-SA 3.0; also includes informal logic!)
-  - Tim Button, [forall x: Cambridge](http://people.ds.cam.ac.uk/tecb2/forallx.shtml) (CC-BY-SA 3.0)
+  - Tim Button, [forall x: Cambridge](http://people.ds.cam.ac.uk/tecb2/forallx.shtml) (CC-BY-SA 3.0), with derivatives:
+    - Anthony Eagle, [forall x: Adelaide](http://antonyeagle.org/pdfs/forallxadl.pdf) (CC-BY-SA 3.0) [Source code ZIP](http://antonyeagle.org/pdfs/forallxadl-source.zip)
+    - Aaron Thomas-Bolduc, Richard Zach, [forall x: Calgary](http://people.ucalgary.ca/%7Erzach/static/forallx/) (CC BY-SA 4.0; also includes chapter on truth-functional completeness from Button's 'Metalogic'), [GitHub source code](https://github.com/rzach/forallx-yyc)
+    - [Proof checker](https://the21stcenturymonads.net/forallx/) for forall x: Cambridge and derivatives by Kevin Klement
+  - Edward Elliot, [forall x: Leeds](http://www.edwardjrelliott.com/uploads/7/4/4/7/74475147/forallx_leeds.pdf) (CC BY-SA 3.0; also includes chapters on probability theory), [Source code Zip](http://www.edwardjrelliott.com/uploads/7/4/4/7/74475147/v.1.3.2.7z) 
+  - J. Robert Loftis and Cathal Woods, [forall x: Lorain County Remix](http://forallxremix.org/), [GitHub source code](https://github.com/rob-helpy-chalk/openintroduction) (CC-BY-SA 3.0; also includes chapters on informal logic)
+
 - Matthias Felleisen, Phokion Kolaitis, Ian Barland, John Greiner, and Moshe Vardi, [Intro to Logic](http://cnx.org/contents/383d4b87-2d7b-454e-99fe-2eaa43eae8ff@20.20:28/Intro_to_Logic) (CC-BY 1.0)
 - Vann McGee, [Logic: The Art of Persuasion and the Science of Truth](http://ocw.mit.edu/courses/linguistics-and-philosophy/24-241-logic-i-fall-2005/index.htm) (CC-BY-NC-SA 4.0)
 
