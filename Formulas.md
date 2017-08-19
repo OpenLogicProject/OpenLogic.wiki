@@ -1,3 +1,3 @@
-open-logic.sty provides ! as an active character for formula (meta)variables. !A, !B, !C etc. can be used to typeset \phi, \psi, \chi or A, B, C.
+[`sty/open-logic-formulas.sty`](https://github.com/OpenLogicProject/OpenLogic/blob/master/sty/open-logic-formulas.sty) provides `!` as an active character for formula (meta)variables. `!A`, `!B`, `!C` etc. can be used to produce `\phi`, `\psi`, `\chi`, ..., or alternatively `A`, `B`, `C`, ...
 
-A, B, C, ... is the default; issue \olgreekformulas in your [[configuration file]] if you want greek metavariables for formulas.
+`\phi`, `\psi`, `\chi`, ... is the default and is turned on by `\olgreekformulas` in your [[configuration file]]. If you want A, B, C, ... instead, say `\ollatinformulas` in your preamble or in your [[configuration file]]. You can also get `\alpha`, `\beta`, `\gamma`, ... with `\olalphagreekformulas`.
