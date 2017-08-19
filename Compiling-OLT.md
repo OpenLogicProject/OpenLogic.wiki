@@ -8,12 +8,6 @@ Although sections, chapters, and parts can be compiled on their own, this will o
 
 The files [`open-logic-debug.tex`](https://github.com/OpenLogicProject/OpenLogic/blob/master/open-logic-debug.tex) and [`open-logic-complete.tex`](https://github.com/OpenLogicProject/OpenLogic/blob/master/open-logic-complete.tex) in the main directory will produce a PDF of the entire text. The former will contain links to [[GitHub|Git]] and other "debugging" information, such as color-coded text and names of labels printed in the margins. `open-logic-complete.tex` will produce a more finished-looking text. But neither is primarily intended for study or teaching.  
 
-# Tailored driver files
-
-To see what a more tailored driver file for a textbook produced from OLP might look like, go to [`courses/sample/`](https://github.com/OpenLogicProject/OpenLogic/tree/master/courses/sample).  That directory contains two files. [`open-logic-sample.tex`](https://github.com/OpenLogicProject/OpenLogic/blob/master/courses/sample/open-logic-sample.tex) is a driver file that, when compiled, produces a selection of material with configuration options suitable for a textbook.
-
-To make your own driver file, perhaps the easiest thing is to copy the `courses/sample` directory to a new subdirectory of `courses/`, say `courses/myversion`. Then rename the files in there to `courses/myversion/myversion.tex` and `courses/myversion/myversion-config.sty`. That will give you something to start from.
-
 # Compiling
 
 Every file should compile on its own using `latex` or `pdflatex`. As usual, you'll need a couple of runs plus a run of `bibtex` to get cross-references and bibliography correct.
@@ -30,6 +24,17 @@ You can also install and use the [`latexmk`](http://www.ctan.org/pkg/latexmk/) t
 latexmk -pdf open-logic-debug 
 ```
 
+# Tailored driver files
+
+To see what a more tailored driver file for a textbook produced from OLP might look like, go to [`courses/sample/`](https://github.com/OpenLogicProject/OpenLogic/tree/master/courses/sample).  That directory contains two files. [`open-logic-sample.tex`](https://github.com/OpenLogicProject/OpenLogic/blob/master/courses/sample/open-logic-sample.tex) is a driver file that, when compiled, produces a selection of material with configuration options suitable for a textbook.
+
+To make your own driver file, perhaps the easiest thing is to copy the `courses/sample` directory to a new subdirectory of `courses/`, say `courses/myversion`. Then rename the files in there to `courses/myversion/myversion.tex` and `courses/myversion/myversion-config.sty`. That will give you something to start from.
+
+There are other, more involved sample textbooks you could use as inspiration or as a starting point, e.g.,:
+
+- [Sets, Logic, Computation](https://github.com/rzach/phil379)
+- [Incompleteness and Computability](https://github.com/rzach/phil479)
+
 # Changing the configuration
 
 The configuration options are set in [`courses/sample/open-logic-sample-config.sty`](https://github.com/OpenLogicProject/OpenLogic/blob/master/courses/sample/open-logic-sample-config.sty). These commands supercede those in the master [[configuration file]], but the main configuration file is loaded first. (There is a [PDF documenting the configuration options](http://builds.openlogicproject.org/open-logic-config.pdf).)
@@ -37,11 +42,6 @@ The configuration options are set in [`courses/sample/open-logic-sample-config.s
 You can define how you want metavariables for [[formulas]] to appear in here as well.
 
 If you want the various environments (theorems, definitions, asides, etc.) to by typeset differently, copy [`open-logic-envs.sty`](https://github.com/OpenLogicProject/OpenLogic/blob/master/open-logic-envs.sty) in the main directory to `courses/myversion/myversion-envs.sty` and edit this as you see fit. (If this file is present, `open-logic-envs.sty` will *not* be loaded, so your version must contain code to typeset all the environments used in the text.
-
-There are other, more involved sample textbooks you could use as inspiration or as a starting point, e.g.,:
-
-- [Sets, Logic, Computation](https://github.com/rzach/phil379)
-- [Incompleteness and Computability](https://github.com/rzach/phil479)
 
 # Troubleshooting
 
