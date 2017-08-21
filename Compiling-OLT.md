@@ -35,13 +35,35 @@ There are other, more involved sample textbooks you could use as inspiration or 
 - [Sets, Logic, Computation](https://github.com/rzach/phil379)
 - [Incompleteness and Computability](https://github.com/rzach/phil479)
 
+If you don't want to go to all that complexity, or you just want a PDF of a few sections, that's possible too. You just need to put a few things in your document.
+
+- Right now, you *have* to use the [`memoir`](https://www.ctan.org/pkg/memoir?lang=en) class or you will get a bunch of error messages. So your document has to start with 
+  ```
+  \documentclass{memoir}
+  ```
+- You have to specify where all the OLP-related stuff lives by defining the `\olpath` command, e.g., if you're working in a folder that's parallel to where you put the OLP files, put this in your preamble:
+  ```
+  \newcommand{\olpath}{../OpenLogic/}
+  ```
+- Somewhere in your preamble, you have to load all the OLP-specific code the material uses:
+  ```
+  \input{\olpath/sty/open-logic.sty}
+  ```
+- Anywhere in your document you can now include material from the OLP, e.g., a part, chapter, or section, by saying:
+  ```
+  \olimport*[sets-functions-relations]{sets-functions-relations}
+  \olimport*[first-order-logic/natural-deduction]{natural-deduction}
+  \olimport*[first-order-logic/beyond]{second-order-logic}
+  ```
+  You can also use any of the commands defined for OLP in your file, e.g., you can copy and paste material from any of the OLP files and change it as you see fit, or write your own. 
+
 ## Changing the configuration
 
-The configuration options are set in [`courses/sample/open-logic-sample-config.sty`](https://github.com/OpenLogicProject/OpenLogic/blob/master/courses/sample/open-logic-sample-config.sty). These commands supercede those in the master [[configuration file]], but the main configuration file is loaded first. (There is a [PDF documenting the configuration options](http://builds.openlogicproject.org/open-logic-config.pdf).)
+You may not like the way the standard configuration file deals with things. If you want to change them, you should add a file `mydocument-config.sty` in the same folder as the document you are compiling. In the sample course text, the configuration options are set in [`courses/sample/open-logic-sample-config.sty`](https://github.com/OpenLogicProject/OpenLogic/blob/master/courses/sample/open-logic-sample-config.sty). These commands supercede those in the master [[configuration file]], but the main configuration file is loaded first. (There is a [PDF documenting the configuration options](http://builds.openlogicproject.org/open-logic-config.pdf).)
 
 You can define how you want metavariables for [[formulas]] to appear in here as well.
 
-If you want the various environments (theorems, definitions, asides, etc.) to by typeset differently, copy [`open-logic-envs.sty`](https://github.com/OpenLogicProject/OpenLogic/blob/master/open-logic-envs.sty) in the main directory to `courses/myversion/myversion-envs.sty` and edit this as you see fit. (If this file is present, `open-logic-envs.sty` will *not* be loaded, so your version must contain code to typeset all the environments used in the text.
+If you want the various *environments* (theorems, definitions, asides, etc.) to by typeset differently, copy [`open-logic-envs.sty`](https://github.com/OpenLogicProject/OpenLogic/blob/master/open-logic-envs.sty) in the main directory to `courses/myversion/myversion-envs.sty` and edit this as you see fit. (If this file is present, `open-logic-envs.sty` will *not* be loaded, so your version must contain code to typeset all the environments used in the text.
 
 ## Troubleshooting
 
