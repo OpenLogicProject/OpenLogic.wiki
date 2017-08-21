@@ -37,10 +37,11 @@ There are other, more involved sample textbooks you could use as inspiration or 
 
 If you don't want to go to all that complexity, or you just want a PDF of a few sections, that's possible too. You just need to put a few things in your document.
 
-- Right now, you *have* to use the [`memoir`](https://www.ctan.org/pkg/memoir?lang=en) class or you will get a bunch of error messages. So your document has to start with 
+- Your document should start with 
   ```
   \documentclass{memoir}
   ```
+  You don't *have* to use the [`memoir`](https://www.ctan.org/pkg/memoir?lang=en) class, but you will get get a bunch of error messages if you use a class that doesn't define the `chapter` heading, since the default `open-logic-envs.sty` numbers theorems, etc., within chapters. So, e.g., `report` also works but not `article`, which doesn't have chapters. You can edit your `...-envs.sty` file accordingly though if you don't want that. Deferring problems to the back or to the end of chapters also won't work, since `sty/open-logic-defer.sty` assumes that `memoir`'s `\memendofchapterhook` command is present.
 - You have to specify where all the OLP-related stuff lives by defining the `\olpath` command, e.g., if you're working in a folder that's parallel to where you put the OLP files, put this in your preamble:
   ```
   \newcommand{\olpath}{../OpenLogic/}
@@ -67,10 +68,10 @@ If you want the various *environments* (theorems, definitions, asides, etc.) to 
 
 ## Troubleshooting
 
-To get photographs in the logician biographies, you also have to install the [`photos`](https://github.com/OpenLogicProject/photos) repository.
+- To get photographs in the logician biographies, you also have to install the [`photos`](https://github.com/OpenLogicProject/photos) repository.
 
-If you get the error
-
-<code>LaTeX Error: \memendofchapterhook undefined.</code>
-
-you have an old version of 'memoir.cls' installed.  You can get the most [[recent version from CTAN|https://www.ctan.org/tex-archive/macros/latex/contrib/memoir/?lang=en]], but you should probably just update your entire TexLive or MikTeX installation.
+- If you get the error
+  ```
+  LaTeX Error: \memendofchapterhook undefined.
+  ```
+  you have an old version of 'memoir.cls' installed (or you're using `sty/open-logic-defer.sty` with a class other than `memoir`).  You can get the most [[recent version from CTAN|https://www.ctan.org/tex-archive/macros/latex/contrib/memoir/?lang=en]], but you should probably just update your entire TexLive or MikTeX installation.
