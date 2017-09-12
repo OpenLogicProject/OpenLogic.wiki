@@ -2,18 +2,18 @@
 
 ### Open
 
-- Craig DeLancey, [A Concise Introduction to Logic](http://pressbooks.opensuny.org/concise-introduction-to-logic/) (CC-BY-SA 4.0)
-- Antony Eagle, [Elements of Deductive Logic](http://philpapers.org/rec/EAGEOD), [GitHub source code](https://github.com/antonyeagle/edl) (CC-BY-SA 4.0)
-- P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (CC-BY-SA 3.0, open source), with derivatives:
-  - Tim Button, [forall x: Cambridge](http://people.ds.cam.ac.uk/tecb2/forallx.shtml) (CC-BY-SA 3.0), with derivatives:
-    - Antony Eagle, [forall x: Adelaide](http://antonyeagle.org/pdfs/forallxadl.pdf) (CC-BY-SA 3.0) [Source code ZIP](http://antonyeagle.org/pdfs/forallxadl-source.zip)
+- Craig DeLancey, [A Concise Introduction to Logic](http://pressbooks.opensuny.org/concise-introduction-to-logic/) (CC BY-SA 4.0)
+- Antony Eagle, [Elements of Deductive Logic](http://philpapers.org/rec/EAGEOD), [GitHub source code](https://github.com/antonyeagle/edl) (CC BY-SA 4.0)
+- P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (CC BY-SA 3.0, open source), with derivatives:
+  - Tim Button, [forall x: Cambridge](http://people.ds.cam.ac.uk/tecb2/forallx.shtml) (CC BY-SA 3.0), with derivatives:
+    - Antony Eagle, [forall x: Adelaide](http://antonyeagle.org/pdfs/forallxadl.pdf) (CC BY-SA 3.0) [Source code ZIP](http://antonyeagle.org/pdfs/forallxadl-source.zip)
     - Aaron Thomas-Bolduc, Richard Zach, [forall x: Calgary](http://people.ucalgary.ca/%7Erzach/static/forallx/) (CC BY-SA 4.0; also includes chapter on truth-functional completeness from Button's 'Metalogic'), [GitHub source code](https://github.com/rzach/forallx-yyc)
     - [Proof checker](https://the21stcenturymonads.net/forallx/) for forall x: Cambridge and derivatives by Kevin Klement
   - Edward Elliot, [forall x: Leeds](http://www.edwardjrelliott.com/uploads/7/4/4/7/74475147/forallx_leeds.pdf) (CC BY-SA 3.0; also includes chapters on probability theory), [Source code Zip](http://www.edwardjrelliott.com/uploads/7/4/4/7/74475147/v.1.3.2.7z) 
-  - J. Robert Loftis and Cathal Woods, [forall x: Lorain County Remix](http://forallxremix.org/), [GitHub source code](https://github.com/rob-helpy-chalk/openintroduction) (CC-BY-SA 3.0; also includes chapters on informal logic)
+  - J. Robert Loftis and Cathal Woods, [forall x: Lorain County Remix](http://forallxremix.org/), [GitHub source code](https://github.com/rob-helpy-chalk/openintroduction) (CC BY-SA 3.0; also includes chapters on informal logic)
 
-- Matthias Felleisen, Phokion Kolaitis, Ian Barland, John Greiner, and Moshe Vardi, [Intro to Logic](http://cnx.org/contents/383d4b87-2d7b-454e-99fe-2eaa43eae8ff@20.20:28/Intro_to_Logic) (CC-BY 1.0)
-- Vann McGee, [Logic: The Art of Persuasion and the Science of Truth](http://ocw.mit.edu/courses/linguistics-and-philosophy/24-241-logic-i-fall-2005/index.htm) (CC-BY-NC-SA 4.0)
+- Matthias Felleisen, Phokion Kolaitis, Ian Barland, John Greiner, and Moshe Vardi, [Intro to Logic](http://cnx.org/contents/383d4b87-2d7b-454e-99fe-2eaa43eae8ff@20.20:28/Intro_to_Logic) (CC BY 1.0)
+- Vann McGee, [Logic: The Art of Persuasion and the Science of Truth](http://ocw.mit.edu/courses/linguistics-and-philosophy/24-241-logic-i-fall-2005/index.htm) (CC BY-NC-SA 4.0)
 
 ### Free, Not Open
 
@@ -39,9 +39,10 @@
 
 ### Open
 
-- Open Logic Project, [The Open Logic Text](http://openlogicproject.org/) (CC-BY 4.0, open source), with derivatives:
-  - Richard Zach, [Sets, Logic, Computation](https://github.com/rzach/phil379) (CC-BY 4.0, open source)
-- Tim Button, [Metatheory](http://people.ds.cam.ac.uk/tecb2/metatheory.shtml) (CC-BY-SA 3.0, open source)
+- Open Logic Project, [The Open Logic Text](http://openlogicproject.org/) (CC BY 4.0, open source), with derivatives:
+  - Richard Zach, [Sets, Logic, Computation](https://github.com/rzach/phil379) (CC BY 4.0, open source)
+  - Richard Zach, [Incompleteness and Computatability](https://github.com/rzach/phil479) (CC BY 4.0, open source)
+- Tim Button, [Metatheory](http://people.ds.cam.ac.uk/tecb2/metatheory.shtml) (CC BY-SA 3.0, open source)
 - Christopher C. Leary and Lars Kristiansen, [A Friendly Introduction to Mathematical Logic](http://minerva.geneseo.edu/a-friendly-introduction-to-mathematical-logic/) (CC BY-SA-NC 3.0, PDF only)
 
 ### Free, Not Open
