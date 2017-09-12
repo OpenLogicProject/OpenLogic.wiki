@@ -42,6 +42,7 @@
 - Open Logic Project, [The Open Logic Text](http://openlogicproject.org/) (CC-BY 4.0, open source), with derivatives:
   - Richard Zach, [Sets, Logic, Computation](https://github.com/rzach/phil379) (CC-BY 4.0, open source)
 - Tim Button, [Metatheory](http://people.ds.cam.ac.uk/tecb2/metatheory.shtml) (CC-BY-SA 3.0, open source)
+- Christopher C. Leary and Lars Kristiansen, [A Friendly Introduction to Mathematical Logic](http://minerva.geneseo.edu/a-friendly-introduction-to-mathematical-logic/) (CC BY-SA-NC 3.0, PDF only)
 
 ### Free, Not Open
 
