@@ -23,6 +23,7 @@
 - [Josh Dever](https://sites.google.com/site/joshdeverphilosophy/), [Get Rational With These Four Weird Tricks!](https://www.dropbox.com/sh/8sf1tvfgg8ujn5j/AABjtx9Za-qFuj60imWns26sa?dl=0)
 - Gary Hardegree, [Symbolic Logic: A First Course](http://courses.umass.edu/phil110-gmh/MAIN/IHome-5.htm)
 - Gary Hardegree, [Symbolic Logic: A Second Course](http://courses.umass.edu/phil310-gmh/MAIN/IHome-4.htm) 
+- Graham Leach-Krouse, [Carnap Book](http://carnap.io/book) (online text with interactive components)
 - Terrence Parsons, [An Exposition of Symbolic Logic](https://sites.google.com/site/tparsons5555/home/logic-text) (text goes with David Kaplan's [Logic 2010](https://logiclx.humnet.ucla.edu/) software and grading system
 - Tony Roy, [Symbolic Logic: An Accessible Introduction to Serious Mathematical Logic, vol. I](http://rocket.csusb.edu/~troy/int-ml.htm)
 - John Slaney, [The Logic Notes](http://users.cecs.anu.edu.au/~jks/Logic.html) 
