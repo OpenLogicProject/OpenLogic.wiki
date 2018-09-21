@@ -27,7 +27,7 @@
 - Gary Hardegree, [Symbolic Logic: A Second Course](http://courses.umass.edu/phil310-gmh/MAIN/IHome-4.htm) 
 - Graham Leach-Krouse, [Carnap Book](http://carnap.io/book) (online text with interactive components)
 - Terrence Parsons, [An Exposition of Symbolic Logic](https://sites.google.com/site/tparsons5555/home/logic-text) (text goes with David Kaplan's [Logic 2010](https://logiclx.humnet.ucla.edu/) software and grading system
-- Tony Roy, [Symbolic Logic: An Accessible Introduction to Serious Mathematical Logic, vol. I](http://rocket.csusb.edu/~troy/int-ml.htm)
+- Tony Roy, [Symbolic Logic: An Accessible Introduction to Serious Mathematical Logic, vol. I](http://rocket.csusb.edu/~troy/int-ml.html)
 - John Slaney, [The Logic Notes](http://users.cecs.anu.edu.au/~jks/Logic.html) 
 - John Slaney, [Logic for Fun](http://l4f.cecs.anu.edu.au/)
 - J. David Velleman, [blogic](http://www.nyu.edu/classes/velleman/blogic/) (online, interactive)
@@ -47,6 +47,7 @@
 - Open Logic Project, [The Open Logic Text](http://openlogicproject.org/) (CC BY 4.0, open source), with derivatives:
   - Richard Zach, [Sets, Logic, Computation](https://github.com/rzach/phil379) (CC BY 4.0, open source)
   - Richard Zach, [Incompleteness and Computatability](https://github.com/rzach/phil479) (CC BY 4.0, open source)
+  - Richard Zach, [Boxes and Diamonds](https://github.com/rzach/boxes-and-diamonds) (CC BY 4.0, open source)
 - Tim Button, [Metatheory](http://people.ds.cam.ac.uk/tecb2/metatheory.shtml) (CC BY-SA 3.0, open source)
 - Christopher C. Leary and Lars Kristiansen, [A Friendly Introduction to Mathematical Logic](http://minerva.geneseo.edu/a-friendly-introduction-to-mathematical-logic/) (CC BY-SA-NC 3.0, PDF only)
 
@@ -58,7 +59,7 @@
 - Gary Hardegree, [Compositional Semantics](http://courses.umass.edu/phil595s-gmh/text.htm)
 - Gary Hardegree, [Set Theory](http://people.umass.edu/gmhwww/595t/text.htm)
 - Jeff Paris, [A Short Course in Predicate Logic](http://bookboon.com/en/a-short-course-in-predicate-logic-ebook)
-- Tony Roy, [Symbolic Logic: An Accessible Introduction to Serious Mathematical Logic, vol. II](http://rocket.csusb.edu/~troy/int-ml.htm)
+- Tony Roy, [Symbolic Logic: An Accessible Introduction to Serious Mathematical Logic, vol. II](http://rocket.csusb.edu/~troy/int-ml.html)
 - Stephen G. Simpson, [Lecture notes](http://www.personal.psu.edu/t20/notes/) on foundations, model theory, incompleteness, undecidability.
 
 ## Other
