@@ -52,6 +52,7 @@
   - Richard Zach, [Boxes and Diamonds](https://github.com/rzach/boxes-and-diamonds) (CC BY 4.0, open source)
 - Tim Button, [Metatheory](http://people.ds.cam.ac.uk/tecb2/metatheory.shtml) (CC BY-SA 3.0, open source)
 - Christopher C. Leary and Lars Kristiansen, [A Friendly Introduction to Mathematical Logic](http://minerva.geneseo.edu/a-friendly-introduction-to-mathematical-logic/) (CC BY-SA-NC 3.0, PDF only)
+- Dave Witte Morris and Joy Morris, [Proofs and Concepts](http://people.uleth.ca/~dave.morris/books/proofs+concepts.html) (CC BY-NC-SA 2.0, open source)
 
 ### Free, Not Open
 
