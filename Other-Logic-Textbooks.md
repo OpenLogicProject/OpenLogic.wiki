@@ -4,6 +4,7 @@
 
 - Craig DeLancey, [A Concise Introduction to Logic](http://pressbooks.opensuny.org/concise-introduction-to-logic/) (CC BY-SA 4.0)
 - Antony Eagle, [Elements of Deductive Logic](http://philpapers.org/rec/EAGEOD), [GitHub source code](https://github.com/antonyeagle/edl) (CC BY-SA 4.0)
+- Graham Leach-Krouse and Jake Ehrlich, [The Carnap Book](https://carnap.io/book), online with [computer support](https://carnap.io/) for exercises (CC BY 4.0)
 - P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (CC BY 4.0, open source), with derivatives:
   - Tim Button, [forall x: Cambridge](http://people.ds.cam.ac.uk/tecb2/forallx.shtml) (CC BY 4.0), with derivatives:
     - Antony Eagle, [forall x: Adelaide](http://antonyeagle.org/pdfs/forallxadl.pdf) (CC BY-SA 3.0) [Source code ZIP](http://antonyeagle.org/pdfs/forallxadl-source.zip)
