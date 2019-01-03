@@ -47,7 +47,7 @@
 
 - Open Logic Project, [The Open Logic Text](http://openlogicproject.org/) (CC BY 4.0, open source), with derivatives:
   - Richard Zach, [Sets, Logic, Computation](https://github.com/rzach/phil379) (CC BY 4.0, open source)
-  - Richard Zach, [Incompleteness and Computatability](https://github.com/rzach/phil479) (CC BY 4.0, open source)
+  - Richard Zach, [Incompleteness and Computability](https://github.com/rzach/phil479) (CC BY 4.0, open source)
   - Richard Zach, [Boxes and Diamonds](https://github.com/rzach/boxes-and-diamonds) (CC BY 4.0, open source)
 - Tim Button, [Metatheory](http://people.ds.cam.ac.uk/tecb2/metatheory.shtml) (CC BY-SA 3.0, open source)
 - Christopher C. Leary and Lars Kristiansen, [A Friendly Introduction to Mathematical Logic](http://minerva.geneseo.edu/a-friendly-introduction-to-mathematical-logic/) (CC BY-SA-NC 3.0, PDF only)
@@ -69,6 +69,6 @@
 - Kai von Fintel, Irene Heim, [Intensional Semantics](http://dspace.mit.edu/bitstream/handle/1721.1/53741/24-973Spring-2005/OcwWeb/Linguistics-and-Philosophy/24-973Spring-2005/LectureNotes/index.htm) (CC-BY-NC-SA 3.0)
 - Steve Yablo, [Modal Logic](https://ocw.mit.edu/courses/linguistics-and-philosophy/24-244-modal-logic-spring-2015/lecture-notes/) (CC-BY-NC-SA 3.0)
 
-"Free" means: can be downloaded for free. "Open" means: available under an open license, i.e., modification and distribution is permitted. "Open source" means the source files from which PDFs can be produced are available.
+"Free" means: can be downloaded or accessed online for free. "Open" means: available under an open license, i.e., modification and distribution is permitted. "Open source" means the source files from which PDFs can be produced are available.
 
 See also the [tracking issue #41](https://github.com/OpenLogicProject/OpenLogic/issues/41) for possible inclusion of materials already freely available.
