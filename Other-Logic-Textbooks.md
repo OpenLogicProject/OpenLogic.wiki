@@ -28,7 +28,7 @@
 - Gary Hardegree, [Symbolic Logic: A First Course](http://courses.umass.edu/phil110-gmh/MAIN/IHome-5.htm)
 - Gary Hardegree, [Symbolic Logic: A Second Course](http://courses.umass.edu/phil310-gmh/MAIN/IHome-4.htm) 
 - Terrence Parsons, [An Exposition of Symbolic Logic](https://sites.google.com/site/tparsons5555/home/logic-text) (text goes with David Kaplan's [Logic 2010](https://logiclx.humnet.ucla.edu/) software and grading system
-- Tony Roy, [Symbolic Logic: An Accessible Introduction to Serious Mathematical Logic, vol. I](http://rocket.csusb.edu/~troy/int-ml.html)
+- Tony Roy, [Symbolic Logic: An Accessible Introduction to Serious Mathematical Logic, vol. I](https://tonyroyphilosophy.net/symbolic-logic/)
 - John Slaney, [The Logic Notes](http://users.cecs.anu.edu.au/~jks/Logic.html) 
 - John Slaney, [Logic for Fun](http://l4f.cecs.anu.edu.au/)
 - J. David Velleman, [blogic](http://www.nyu.edu/classes/velleman/blogic/) (online, interactive)
@@ -61,7 +61,7 @@
 - Gary Hardegree, [Compositional Semantics](http://courses.umass.edu/phil595s-gmh/text.htm)
 - Gary Hardegree, [Set Theory](http://people.umass.edu/gmhwww/595t/text.htm)
 - Jeff Paris, [A Short Course in Predicate Logic](http://bookboon.com/en/a-short-course-in-predicate-logic-ebook)
-- Tony Roy, [Symbolic Logic: An Accessible Introduction to Serious Mathematical Logic, vol. II](http://rocket.csusb.edu/~troy/int-ml.html)
+- Tony Roy, [Symbolic Logic: An Accessible Introduction to Serious Mathematical Logic, vol. II](https://tonyroyphilosophy.net/symbolic-logic/)
 - Stephen G. Simpson, [Lecture notes](http://www.personal.psu.edu/t20/notes/) on foundations, model theory, incompleteness, undecidability.
 
 ## Other
