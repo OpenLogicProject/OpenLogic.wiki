@@ -64,10 +64,24 @@
 - Tony Roy, [Symbolic Logic: An Accessible Introduction to Serious Mathematical Logic, vol. II](https://tonyroyphilosophy.net/symbolic-logic/)
 - Stephen G. Simpson, [Lecture notes](http://www.personal.psu.edu/t20/notes/) on foundations, model theory, incompleteness, undecidability.
 
-## Other
+## Modal Logic
 
 - Kai von Fintel, Irene Heim, [Intensional Semantics](http://dspace.mit.edu/bitstream/handle/1721.1/53741/24-973Spring-2005/OcwWeb/Linguistics-and-Philosophy/24-973Spring-2005/LectureNotes/index.htm) (CC-BY-NC-SA 3.0)
+
 - Steve Yablo, [Modal Logic](https://ocw.mit.edu/courses/linguistics-and-philosophy/24-244-modal-logic-spring-2015/lecture-notes/) (CC-BY-NC-SA 3.0)
+
+## Formal Epistemology
+
+- Richard Pettigrew and Jonatahn Weisberg, [The Open Handbook of Formal Epistemology](https://jonathanweisberg.org/post/open-handbook/) (CC BY-NC-ND 4.0)
+
+- Wolfgang Schwarz, [Belief, Desire, and Rational Choice](https://www.umsu.de/bdrc/bdrc.pdf) (CC BY-NC-SA 4.0)
+
+- Michael Strevens, [Notes on Bayesian Confirmation Theory](http://www.nyu.edu/classes/strevens/BCT/BCT.pdf)
+
+- Brian Weatherson, [Lecture Notes on Decision Theory](http://brian.weatherson.org/DTBook-15.pdf) (CC BY-NC-SA 4.0, [open source](http://brian.weatherson.org/DT15.zip))
+
+- Jonathan Weisberg, [Odds & Ends: Introducing Probability & Decision with a Visual Emphasis](https://jonathanweisberg.org/vip/) (open source)
+
 
 "Free" means: can be downloaded or accessed online for free. "Open" means: available under an open license, i.e., modification and distribution is permitted. "Open source" means the source files from which PDFs can be produced are available.
 
