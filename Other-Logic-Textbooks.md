@@ -8,7 +8,7 @@
 - P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (CC BY 4.0, open source), with derivatives:
   - Tim Button, [forall x: Cambridge](http://people.ds.cam.ac.uk/tecb2/forallx.shtml) (CC BY 4.0), with derivatives:
     - Antony Eagle, [forall x: Adelaide](http://antonyeagle.org/pdfs/forallxadl.pdf) (CC BY-SA 3.0) [Source code ZIP](http://antonyeagle.org/pdfs/forallxadl-source.zip)
-    - Aaron Thomas-Bolduc, Richard Zach, [forall x: Calgary](http://forallx.openlogicproject.org/) (CC BY 4.0; also includes chapter on truth-functional completeness from Button's 'Metalogic'), [GitHub source code](https://github.com/rzach/forallx-yyc) with derivatives:
+    - Aaron Thomas-Bolduc, Richard Zach, [forall x: Calgary](http://forallx.openlogicproject.org/) (CC BY 4.0; also includes chapter on truth-functional completeness and soundness from Button's 'Metalogic' and chapters on semantics and proof theory of modal logic from Rob Trueman), [GitHub source code](https://github.com/rzach/forallx-yyc) with derivatives:
       - Catrin Campbell-Moore, [forall x: Bristol](https://github.com/catrincm/forallx-bris) (CC BY-SA 4.0)
     - Kathryn Lindemann, [forall x: SLU](http://www.klindeman.com/forallx.html) (CC BY-SA 3.0)
     - [Proof checker](https://the21stcenturymonads.net/forallx/) for forall x: Cambridge and derivatives by Kevin Klement
