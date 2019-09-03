@@ -11,7 +11,7 @@
     - Aaron Thomas-Bolduc, Richard Zach, [forall x: Calgary](http://forallx.openlogicproject.org/) (CC BY 4.0; also includes chapter on truth-functional completeness and soundness from Button's 'Metalogic' and chapters on semantics and proof theory of modal logic from Rob Trueman), [GitHub source code](https://github.com/rzach/forallx-yyc) with derivatives:
       - Catrin Campbell-Moore, [forall x: Bristol](https://github.com/catrincm/forallx-bris) (CC BY-SA 4.0)
     - Kathryn Lindemann, [forall x: SLU](http://www.klindeman.com/forallx.html) (CC BY-SA 3.0)
-    - [Proof checker](https://the21stcenturymonads.net/forallx/) for forall x: Cambridge and derivatives by Kevin Klement
+    - [Proof checker](https://proofs.openlogicproject.org/) for forall x: Cambridge and derivatives by Kevin Klement
   - Nathan Carter, [forall x in Lurch](http://web.bentley.edu/empl/c/ncarter/faxil/) (CC BY-SA 3.0; for use with the Lurch mathematics editor, which can check proofs!), [No source code] 
   - Edward Elliot, [forall x: Leeds](http://www.edwardjrelliott.com/uploads/7/4/4/7/74475147/forallx_leeds.pdf) (CC BY-SA 3.0; also includes chapters on probability theory), [Source code Zip](http://www.edwardjrelliott.com/uploads/7/4/4/7/74475147/v.1.3.2.7z)
   - Jonathan Jenkins Ichikawa, [forall x: UBC](http://jichikawa.net/forall-x-ubc-edition/) (CC BY-SA 3.0), includes trees in addition to natural deduction proofs
@@ -46,8 +46,8 @@
 ### Open
 
 - Open Logic Project, [The Open Logic Text](http://openlogicproject.org/) (CC BY 4.0, open source), with derivatives:
-  - Richard Zach, [Sets, Logic, Computation](https://github.com/rzach/phil379) (CC BY 4.0, open source)
-  - Richard Zach, [Incompleteness and Computability](https://github.com/rzach/phil479) (CC BY 4.0, open source)
+  - Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/) (CC BY 4.0, open source)
+  - Richard Zach, [Incompleteness and Computability](https://ic.openlogicproject.org/) (CC BY 4.0, open source)
   - Richard Zach, [Boxes and Diamonds](https://github.com/rzach/boxes-and-diamonds) (CC BY 4.0, open source)
 - Tim Button, [Metatheory](http://people.ds.cam.ac.uk/tecb2/metatheory.shtml) (CC BY-SA 3.0, open source)
 - Christopher C. Leary and Lars Kristiansen, [A Friendly Introduction to Mathematical Logic](http://minerva.geneseo.edu/a-friendly-introduction-to-mathematical-logic/) (CC BY-SA-NC 3.0, PDF only)
