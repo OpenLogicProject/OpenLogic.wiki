@@ -40,7 +40,11 @@ Suppose you want to add a section or chapter to OLP.  You should do this in a "f
 
     git checkout -b FancyLogic
 
-You could now add sections on fancy logic to your fork of OLP. You can commit your changes to your local repository with 
+You could now add sections on fancy logic to the `FancyLogic` branch of your fork of OLP.
+
+If you're not planning to make significant changes, e.g., if all you want is to correct an error in an existing file, you can skip the branch stuff and just edit the file directly.
+
+You can commit your changes to your local repository with 
 
     git commit -a
 
@@ -48,15 +52,25 @@ To keep your repository up-to-date with changes made in the original OLP reposit
 
     git pull upstream master
 
-You should do this before issuing a pull request at the latest to make sure the differences between your forked copy and the official repository consists just in your additions or changes and not in additions or changes made to the official repository not yet included in your forked copy. 
+You should do this at the latest before issuing a pull request, to make sure the differences between your forked copy and the official repository consists just in your additions or changes and not in additions or changes made to the official repository not yet included in your forked copy.
 
-You should of course also push changes to your forked copy of OLP to your forked copy of OLP on github with
+Make sure that the files in your fork compile without errors!
+
+You should of course also push changes of your local forked copy to your forked copy of OLP on github with
 
     git push
 
 ### Pull Request
 
-When you're happy with your contribution and you want the OLP editors to have a look, and perhaps include some or all of your changes in the official OLP repository, you can click on the "compare" button on github's repository viewer. It will display a summary of differences between the official repository and your forked copy. Enter a title and leave a comment describing your changes and press "Send pull request". 
+When you're happy with your contribution and you want the OLP editors to have a look, and perhaps include some or all of your changes in the official OLP repository, you can click on the "compare" button on github's repository viewer. It will display a summary of differences between the official repository and your forked copy. Enter a title and leave a comment describing your changes and press "Send pull request".
+
+GitHub will first of all compile the complete text with your changes. If it compiles ok, the pull request will say that "all checks have passed." Then an editor will look at your changes. They will either
+
+1. just include ("merge") your changes into the main repository, or
+2. ask you to change something  
+3. explain why your proposed change can't or won't be included
+
+In the second case, you can then make additional changes in your local copy of your fork, and again use the `push` command to send them to your fork on GitHub. This will automatically update your pull request.
 
 ### See also
 
