@@ -6,7 +6,7 @@
 - Antony Eagle, [Elements of Deductive Logic](https://antonyeagle.org/logic.html), [GitHub source code](https://github.com/antonyeagle/edl) (CC BY-SA 4.0)
 - Graham Leach-Krouse and Jake Ehrlich, [The Carnap Book](https://carnap.io/book), online with [computer support](https://carnap.io/) for exercises (CC BY 4.0)
 - P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (CC BY 4.0, open source), with derivatives:
-  - Tim Button, [forall x: Cambridge](http://people.ds.cam.ac.uk/tecb2/forallx.shtml) (CC BY 4.0), with derivatives:
+  - Tim Button, [forall x: Cambridge](http://www.homepages.ucl.ac.uk/~uctytbu/OERs.html) (CC BY 4.0) [GitHub source code](https://github.com/OpenLogicProject/forallx-cam), with derivatives:
     - Antony Eagle, [forall x: Adelaide](https://antonyeagle.org/logic.html) (CC BY-SA 3.0) [Github code](https://github.com/antonyeagle/forallx-adl)
     - Aaron Thomas-Bolduc, Richard Zach, [forall x: Calgary](http://forallx.openlogicproject.org/) (CC BY 4.0; also includes chapter on truth-functional completeness and soundness from Button's 'Metalogic' and chapters on semantics and proof theory of modal logic from Rob Trueman), [GitHub source code](https://github.com/rzach/forallx-yyc) with derivatives:
       - Catrin Campbell-Moore, [forall x: Bristol](https://github.com/catrincm/forallx-bris) (CC BY-SA 4.0)
@@ -49,6 +49,7 @@
 ### Open
 
 - Open Logic Project, [The Open Logic Text](http://openlogicproject.org/) (CC BY 4.0, open source), with derivatives:
+  - Tim Button, [Set Theory](http://builds.openlogicproject.org/courses/set-theory/) (CC BY 4.0, open source)
   - Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/) (CC BY 4.0, open source)
   - Richard Zach, [Incompleteness and Computability](https://ic.openlogicproject.org/) (CC BY 4.0, open source)
   - Richard Zach, [Boxes and Diamonds](https://github.com/rzach/boxes-and-diamonds) (CC BY 4.0, open source)
