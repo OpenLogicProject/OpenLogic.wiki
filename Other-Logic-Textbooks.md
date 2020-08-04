@@ -12,7 +12,7 @@
       - Catrin Campbell-Moore, [forall x: Bristol](https://github.com/catrincm/forallx-bris) (CC BY-SA 4.0)
       - Greg Johnson, [forall x: Mississippi State edition](https://github.com/loighic/forallx-msu) (CC BY 4.0)
     - Kathryn Lindemann, [forall x: SLU](http://www.klindeman.com/forallx.html) (CC BY-SA 3.0)
-    - Michael Rieppel, [forall x: SYR](https://mrieppel.net/teaching.html#forallx) (CC BY-SA 4.0)
+    - Michael Rieppel, [forall x: SYR](https://mrieppel.net/teaching.html#forallx) (CC BY-SA 4.0) [GitHub source code](https://github.com/mrieppel/forallxsyr)
     - [Proof checker](https://proofs.openlogicproject.org/) for forall x: Cambridge and derivatives by Kevin Klement
   - Nathan Carter, [forall x in Lurch](http://web.bentley.edu/empl/c/ncarter/faxil/) (CC BY-SA 3.0; for use with the Lurch mathematics editor, which can check proofs!), [No source code] 
   - Edward Elliot, [forall x: Leeds](http://www.edwardjrelliott.com/uploads/7/4/4/7/74475147/forallx_leeds.pdf) (CC BY-SA 3.0; also includes chapters on probability theory), [Source code Zip](http://www.edwardjrelliott.com/uploads/7/4/4/7/74475147/v.1.3.2.7z)
