@@ -22,6 +22,7 @@
 - Matthias Felleisen, Phokion Kolaitis, Ian Barland, John Greiner, and Moshe Vardi, [Intro to Logic](http://cnx.org/contents/383d4b87-2d7b-454e-99fe-2eaa43eae8ff@20.20:28/Intro_to_Logic) (CC BY 1.0)
 - Vann McGee, [Logic: The Art of Persuasion and the Science of Truth](http://ocw.mit.edu/courses/linguistics-and-philosophy/24-241-logic-i-fall-2005/index.htm) (CC BY-NC-SA 4.0)
 - Derek Turner, [Form and Content: An Introduction to Formal Logic](https://digitalcommons.conncoll.edu/oer/1/) (CC BY-NC-ND 4.0)
+- Matthew J. Van Cleve, [Introduction to Logic and Critical thinking](https://open.umn.edu/opentextbooks/textbooks/457) (CC BY)
 
 ### Free, Not Open
 
