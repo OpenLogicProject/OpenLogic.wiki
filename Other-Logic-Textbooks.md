@@ -5,12 +5,16 @@
 - Craig DeLancey, [A Concise Introduction to Logic](http://pressbooks.opensuny.org/concise-introduction-to-logic/) (CC BY-SA 4.0)
 - Antony Eagle, [Elements of Deductive Logic](https://antonyeagle.org/logic.html), [GitHub source code](https://github.com/antonyeagle/edl) (CC BY-SA 4.0)
 - Graham Leach-Krouse and Jake Ehrlich, [The Carnap Book](https://carnap.io/book), online with [computer support](https://carnap.io/) for exercises (CC BY 4.0)
-- P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (CC BY 4.0, open source) [GitHub source code](https://github.com/OpenLogicProject/forallx), with derivatives:
+- P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (CC BY 4.0, open source) [GitHub source code](https://github.com/OpenLogicProject/forallx). This version is supported by [Carnap](http://carnap.io). Many derivatives exist:
   - Tim Button, [forall x: Cambridge](http://www.homepages.ucl.ac.uk/~uctytbu/OERs.html) (CC BY 4.0) [GitHub source code](https://github.com/OpenLogicProject/forallx-cam), with derivatives:
     - Antony Eagle, [forall x: Adelaide](https://antonyeagle.org/logic.html) (CC BY 4.0) [Github code](https://github.com/antonyeagle/forallx-adl)
     - Aaron Thomas-Bolduc, Richard Zach, [forall x: Calgary](http://forallx.openlogicproject.org/) (CC BY 4.0; also includes chapter on truth-functional completeness and soundness from Button's 'Metalogic' and chapters on semantics and proof theory of modal logic from Rob Trueman), [GitHub source code](https://github.com/rzach/forallx-yyc), with derivatives:
       - Catrin Campbell-Moore, [forall x: Bristol](https://github.com/catrincm/forallx-bris) (CC BY-SA 4.0)
       - Greg Johnson, [forall x: Mississippi State edition](https://github.com/loighic/forallx-msu) (CC BY 4.0)
+
+      This version is also supported by [Carnap](http://carnap.io). Translations into German and Portuguese are available:
+      - Daniel Durante, Maria da Paz Nunes de Medeiros, [Para Todxs: Natal](https://philpapers.org/rec/MAGPTN) (CC BY 4.0; translation into Portuguese without chapters on metatheory and modal logic)
+      - Simon Wimmer, [forall x: Dortmund](https://github.com/sbwimmer/forallx-do) (CC BY 4.0; translation into German without chapters on metatheory)
     - Kathryn Lindemann, [forall x: SLU](http://www.klindeman.com/forallx.html) (CC BY-SA 3.0)
     - Michael Rieppel, [forall x: SYR](https://mrieppel.net/teaching.html#forallx) (CC BY-SA 4.0) [GitHub source code](https://github.com/mrieppel/forallxsyr)
     - [Proof checker](https://proofs.openlogicproject.org/) for forall x: Cambridge and derivatives by Kevin Klement
@@ -72,12 +76,12 @@
 ## Modal Logic
 
 - Kai von Fintel, Irene Heim, [Intensional Semantics](http://dspace.mit.edu/bitstream/handle/1721.1/53741/24-973Spring-2005/OcwWeb/Linguistics-and-Philosophy/24-973Spring-2005/LectureNotes/index.htm) (CC-BY-NC-SA 3.0)
-
 - Steve Yablo, [Modal Logic](https://ocw.mit.edu/courses/linguistics-and-philosophy/24-244-modal-logic-spring-2015/lecture-notes/) (CC-BY-NC-SA 3.0)
+- Richard Zach, [Boxes and Diamonds](https://github.com/rzach/boxes-and-diamonds) (CC BY 4.0, open source)
 
 ## Formal Epistemology
 
-- Richard Pettigrew and Jonatahn Weisberg, [The Open Handbook of Formal Epistemology](https://jonathanweisberg.org/post/open-handbook/) (CC BY-NC-ND 4.0)
+- Richard Pettigrew and Jonathan Weisberg, [The Open Handbook of Formal Epistemology](https://jonathanweisberg.org/post/open-handbook/) (CC BY-NC-ND 4.0)
 
 - Wolfgang Schwarz, [Belief, Desire, and Rational Choice](https://www.umsu.de/bdrc/bdrc.pdf) (CC BY-NC-SA 4.0)
 
