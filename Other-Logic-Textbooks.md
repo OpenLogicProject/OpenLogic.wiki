@@ -10,6 +10,7 @@
     - Antony Eagle, [forall x: Adelaide](https://antonyeagle.org/logic.html) (CC BY 4.0) [Github code](https://github.com/antonyeagle/forallx-adl)
     - Aaron Thomas-Bolduc, Richard Zach, [forall x: Calgary](http://forallx.openlogicproject.org/) (CC BY 4.0; also includes chapter on truth-functional completeness and soundness from Button's 'Metalogic' and chapters on semantics and proof theory of modal logic from Rob Trueman), [GitHub source code](https://github.com/rzach/forallx-yyc), with derivatives:
       - Catrin Campbell-Moore, [forall x: Bristol](https://github.com/catrincm/forallx-bris) (CC BY-SA 4.0)
+      - J. Dmitri Gallow, [forall x: The Pitt Edition](http://jdmitrigallow.com/teaching/logic19/text.pdf) (CC BY 4.0)
       - Greg Johnson, [forall x: Mississippi State edition](https://github.com/loighic/forallx-msu) (CC BY 4.0)
 
       This version is also supported by [Carnap](http://carnap.io). Translations into German and Portuguese are available:
