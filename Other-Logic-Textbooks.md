@@ -8,14 +8,16 @@
 - P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (CC BY 4.0, open source) [GitHub source code](https://github.com/OpenLogicProject/forallx). This version is supported by [Carnap](http://carnap.io). Many derivatives exist:
   - Tim Button, [forall x: Cambridge](http://www.homepages.ucl.ac.uk/~uctytbu/OERs.html) (CC BY 4.0) [GitHub source code](https://github.com/OpenLogicProject/forallx-cam), with derivatives:
     - Antony Eagle, [forall x: Adelaide](https://antonyeagle.org/logic.html) (CC BY 4.0) [Github code](https://github.com/antonyeagle/forallx-adl)
-    - Aaron Thomas-Bolduc, Richard Zach, [forall x: Calgary](http://forallx.openlogicproject.org/) (CC BY 4.0; also includes chapter on truth-functional completeness and soundness from Button's 'Metalogic' and chapters on semantics and proof theory of modal logic from Rob Trueman), [GitHub source code](https://github.com/rzach/forallx-yyc), with derivatives:
+    - Aaron Thomas-Bolduc, Richard Zach, [forall x: Calgary](http://forallx.openlogicproject.org/) (CC BY 4.0; also includes chapter on truth-functional completeness and soundness from Button's 'Metalogic' and chapters on semantics and proof theory of modal logic from Rob Trueman), [GitHub source code](https://github.com/rzach/forallx-yyc). This version is also supported by [Carnap](http://carnap.io).
+
+      Translations:
+      - Portuguese: Daniel Durante, Maria da Paz Nunes de Medeiros, [Para Tod*x*s: Natal](https://github.com/Grupo-de-Estudos-em-Logica-da-UFRN/Para-Todxs-Natal) (CC BY 4.0)
+      - German: Simon Wimmer, [forall x: Dortmund](https://github.com/sbwimmer/forallx-do) (CC BY 4.0; translation into German without chapters on metatheory)
+
+      Derivatives based on forall x: Calgary:
       - Catrin Campbell-Moore, [forall x: Bristol](https://github.com/catrincm/forallx-bris) (CC BY-SA 4.0)
       - J. Dmitri Gallow, [forall x: The Pitt Edition](http://jdmitrigallow.com/teaching/logic19/text.pdf) (CC BY 4.0)
       - Greg Johnson, [forall x: Mississippi State edition](https://github.com/loighic/forallx-msu) (CC BY 4.0)
-
-      This version is also supported by [Carnap](http://carnap.io). Translations into German and Portuguese are available:
-      - Daniel Durante, Maria da Paz Nunes de Medeiros, [Para Todxs: Natal](https://philpapers.org/rec/MAGPTN) (CC BY 4.0; translation into Portuguese without chapters on metatheory and modal logic)
-      - Simon Wimmer, [forall x: Dortmund](https://github.com/sbwimmer/forallx-do) (CC BY 4.0; translation into German without chapters on metatheory)
     - Kathryn Lindemann, [forall x: SLU](http://www.klindeman.com/forallx.html) (CC BY-SA 3.0)
     - Michael Rieppel, [forall x: SYR](https://mrieppel.net/teaching.html#forallx) (CC BY-SA 4.0) [GitHub source code](https://github.com/mrieppel/forallxsyr)
     - [Proof checker](https://proofs.openlogicproject.org/) for forall x: Cambridge and derivatives by Kevin Klement
