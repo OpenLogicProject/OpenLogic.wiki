@@ -47,7 +47,7 @@
 
 ### Commercial Texts now Free
 
-- Howard Pospesel and David Marans, [Arguments: Deductive Logic Exercises](http://arguments.dss.ucdavis.edu/) (2nd ed, 1978, Prentice Hall) 
+- Howard Pospesel and David Marans, [Arguments: Deductive Logic Exercises](http://arguments.dss.ucdavis.edu/) (2nd ed, 1978, Prentice Hall) ([alternate download site](http://humbox.ac.uk/5509/))
 - Paul Teller, [A Modern Formal Logic Primer](http://tellerprimer.ucdavis.edu/) (1989, Prentice Hall)
 
 
