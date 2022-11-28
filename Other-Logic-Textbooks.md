@@ -27,6 +27,7 @@
       - Catrin Campbell-Moore, [forall x: Bristol](https://github.com/catrincm/forallx-bris) (CC BY-SA 4.0)
       - J. Dmitri Gallow, [forall x: The Pitt Edition](http://jdmitrigallow.com/teaching/logic19/text.pdf) (CC BY 4.0)
       - Greg Johnson, [forall x: Mississippi State edition](https://github.com/loighic/forallx-msu) (CC BY 4.0)
+      - Davis Smith, [forall x: R^3](https://github.com/ProfDavisSmith/forallxR3) (CC BY 4.0)
     - [Proof checker](https://proofs.openlogicproject.org/) for forall x: Cambridge and derivatives by Kevin Klement
   - Nathan Carter, [forall x in Lurch](http://web.bentley.edu/empl/c/ncarter/faxil/) (CC BY-SA 3.0; for use with the Lurch mathematics editor, which can check proofs!), [No source code] 
   - Edward Elliot, [forall x: Leeds](http://www.edwardjrelliott.com/uploads/7/4/4/7/74475147/forallx_leeds.pdf) (CC BY-SA 3.0; also includes chapters on probability theory), [Source code Zip](http://www.edwardjrelliott.com/uploads/7/4/4/7/74475147/v.1.3.2.7z)
