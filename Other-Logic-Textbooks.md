@@ -39,6 +39,7 @@
 - Vann McGee, [Logic: The Art of Persuasion and the Science of Truth](http://ocw.mit.edu/courses/linguistics-and-philosophy/24-241-logic-i-fall-2005/index.htm) (CC BY-NC-SA 4.0)
 - Derek Turner, [Form and Content: An Introduction to Formal Logic](https://digitalcommons.conncoll.edu/oer/1/) (CC BY-NC-ND 4.0)
 - Matthew J. Van Cleve, [Introduction to Logic and Critical thinking](https://open.umn.edu/opentextbooks/textbooks/457) (CC BY)
+- Sean Walsh, [Introductory Logic](https://carnap.io/shared/walsh@g.ucla.edu/book-mainpage.pandoc) (CC BY-SA-NC 4.0; an open text fully based on Carnap)
 
 ### Free, Not Open
 
