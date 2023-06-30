@@ -8,6 +8,7 @@
 - P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (CC BY 4.0, open source) [GitHub source code](https://github.com/OpenLogicProject/forallx). This version is supported by [Carnap](http://carnap.io). 
 
   Translations:
+  - Hungarian: [forall x: Pecs](https://github.com/bodri5/forallxPecs) (CC BY 4.0)
   - Spanish: [paratodo x: Una Introducción a la Lógica Formal](https://scholarsarchive.library.albany.edu/cas_philosophy_scholar_books/4/) (CC BY-SA 3.0)
 
   Derivatives:
@@ -26,6 +27,7 @@
       Derivatives based on forall x: Calgary:
       - Catrin Campbell-Moore, [forall x: Bristol](https://github.com/catrincm/forallx-bris) (CC BY-SA 4.0)
       - J. Dmitri Gallow, [forall x: The Pitt Edition](http://jdmitrigallow.com/teaching/logic19/text.pdf) (CC BY 4.0)
+      - Patrick Girard, Andrew Withy, Jeremy Seligman, [forall x: Auckland](https://github.com/jseligma/forallx-auckland) (CC By 4.0) (Significantly revised, combines elements of the Cambridge and Calgary versions and uses the truth trees of the UBC version for proofs. No modal logic or metatheory)
       - Greg Johnson, [forall x: Mississippi State edition](https://github.com/loighic/forallx-msu) (CC BY 4.0)
       - Davis Smith, [forall x: R^3](https://github.com/ProfDavisSmith/forallxR3) (CC BY 4.0; truth-functional logic only)
       - Marcus Rossberg, [forall x: UConn](https://rossberg.philosophy.uconn.edu/forallx/) (CC BY 4.0; includes a chapter on non-classical logic but leaves out the chapters on metatheory and modal logic)
