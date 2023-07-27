@@ -2,10 +2,10 @@
 
 ### Open
 
-- Craig DeLancey, [A Concise Introduction to Logic](http://pressbooks.opensuny.org/concise-introduction-to-logic/) (CC BY-SA 4.0)
-- Antony Eagle, [Elements of Deductive Logic](https://antonyeagle.org/logic.html), [GitHub source code](https://github.com/antonyeagle/edl) (CC BY-SA 4.0)
-- Graham Leach-Krouse and Jake Ehrlich, [The Carnap Book](https://carnap.io/book), online with [computer support](https://carnap.io/) for exercises (CC BY 4.0)
-- P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (CC BY 4.0, open source) [GitHub source code](https://github.com/OpenLogicProject/forallx). This version is supported by [Carnap](http://carnap.io). 
+- Craig DeLancey, [A Concise Introduction to Logic](https://milneopentextbooks.org/concise-introduction-to-logic/) (PDF, HTML, EBUB; CC BY-SA 4.0)
+- Antony Eagle, [Elements of Deductive Logic](https://antonyeagle.org/logic.html), [GitHub source code](https://github.com/antonyeagle/edl) (PDF; CC BY-SA 4.0)
+- Graham Leach-Krouse and Jake Ehrlich, [The Carnap Book](https://carnap.io/book), online with [computer support](https://carnap.io/) for exercises (HTML; CC BY 4.0)
+- P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (PDF; CC BY 4.0, open source) [GitHub source code](https://github.com/OpenLogicProject/forallx). This version is supported by [Carnap](http://carnap.io). 
 
   Translations:
   - Hungarian: [forall x: Pecs](https://github.com/bodri5/forallxPecs) (CC BY 4.0)
@@ -18,7 +18,7 @@
     - Antony Eagle, [forall x: Adelaide](https://antonyeagle.org/logic.html) (CC BY 4.0) [Github code](https://github.com/antonyeagle/forallx-adl)
     - Kathryn Lindemann, [forall x: SLU](http://www.klindeman.com/forallx.html) (CC BY-SA 3.0)
     - Michael Rieppel, [forall x: SYR](https://mrieppel.net/teaching.html#forallx) (CC BY-SA 4.0) [GitHub source code](https://github.com/mrieppel/forallxsyr)
-    - Aaron Thomas-Bolduc, Richard Zach, [forall x: Calgary](http://forallx.openlogicproject.org/) (CC BY 4.0; also includes chapter on truth-functional completeness and soundness from Button's 'Metalogic' and chapters on semantics and proof theory of modal logic from Rob Trueman), [GitHub source code](https://github.com/rzach/forallx-yyc). This version is also supported by [Carnap](http://carnap.io).
+    - Aaron Thomas-Bolduc, Richard Zach, [forall x: Calgary](http://forallx.openlogicproject.org/) (CC BY 4.0; also includes chapter on truth-functional completeness and soundness from Button's 'Metalogic' and chapters on semantics and proof theory of modal logic from Rob Trueman), [GitHub source code](https://github.com/rzach/forallx-yyc). This version is also supported by [Carnap](http://carnap.io) and also available in [HTML with accessibility features](https://forallx.openlogicproject.org/html/).
 
       Translations of forall x: Calgary:
       - Portuguese: Daniel Durante, Maria da Paz Nunes de Medeiros, [Para Tod*x*s: Natal](https://github.com/Grupo-de-Estudos-em-Logica-da-UFRN/Para-Todxs-Natal) (CC BY 4.0)
