@@ -4,7 +4,7 @@ Please see the [very useful review](https://dailynous.com/2023/07/10/logic-cours
 
 ### Open
 
-- Craig DeLancey, [A Concise Introduction to Logic](https://milneopentextbooks.org/concise-introduction-to-logic/) (PDF, HTML, EBUB; CC BY-SA 4.0)
+- Craig DeLancey, [A Concise Introduction to Logic](https://milneopentextbooks.org/concise-introduction-to-logic/) (PDF, HTML, EBUB; CC BY-SA 4.0). With [online proof checker](https://proof-checker.org/) based on [Kevin Klement's](https://github.com/OpenLogicProject/fitch-checker)
 - Antony Eagle, [Elements of Deductive Logic](https://antonyeagle.org/logic.html), [GitHub source code](https://github.com/antonyeagle/edl) (PDF; CC BY-SA 4.0)
 - Graham Leach-Krouse and Jake Ehrlich, [The Carnap Book](https://carnap.io/book), online with [computer support](https://carnap.io/) for exercises (HTML; CC BY 4.0)
 - P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (PDF; CC BY 4.0, open source) [GitHub source code](https://github.com/OpenLogicProject/forallx). This version is supported by [Carnap](http://carnap.io). 
