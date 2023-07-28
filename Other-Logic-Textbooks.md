@@ -1,5 +1,7 @@
 ## Intro Texts
 
+Please see the [very useful review](https://dailynous.com/2023/07/10/logic-courseware-surveyed/) of many of the textbooks below by Curtis Franks.
+
 ### Open
 
 - Craig DeLancey, [A Concise Introduction to Logic](https://milneopentextbooks.org/concise-introduction-to-logic/) (PDF, HTML, EBUB; CC BY-SA 4.0)
