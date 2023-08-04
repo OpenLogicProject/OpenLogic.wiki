@@ -11,6 +11,7 @@ Please see the [very useful review](https://dailynous.com/2023/07/10/logic-cours
 
   Translations:
   - Hungarian: [forall x: Pecs](https://github.com/bodri5/forallxPecs) (CC BY 4.0)
+  - Icelandic: [fyrir öll x](https://www.asgeirberg.org/fyrirollx/) (CC BY 4.0) 
   - Spanish: [paratodo x: Una Introducción a la Lógica Formal](https://scholarsarchive.library.albany.edu/cas_philosophy_scholar_books/4/) (CC BY-SA 3.0)
 
   Derivatives:
@@ -28,6 +29,7 @@ Please see the [very useful review](https://dailynous.com/2023/07/10/logic-cours
 
       Derivatives based on forall x: Calgary:
       - Catrin Campbell-Moore, [forall x: Bristol](https://github.com/catrincm/forallx-bris) (CC BY-SA 4.0)
+      - Colin Caret, [forall x: Utrecht](https://www.amazon.nl/-/en/Colin-R-Caret/dp/B0BS8R6MCS) (no download or source)
       - J. Dmitri Gallow, [forall x: The Pitt Edition](http://jdmitrigallow.com/teaching/logic19/text.pdf) (CC BY 4.0)
       - Patrick Girard, Andrew Withy, Jeremy Seligman, [forall x: Auckland](https://github.com/jseligma/forallx-auckland) (CC By 4.0) (Significantly revised, combines elements of the Cambridge and Calgary versions and uses the truth trees of the UBC version for proofs. No modal logic or metatheory)
       - Greg Johnson, [forall x: Mississippi State edition](https://github.com/loighic/forallx-msu) (CC BY 4.0)
