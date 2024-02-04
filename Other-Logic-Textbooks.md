@@ -9,13 +9,15 @@ Please see the [very useful review](https://dailynous.com/2023/07/10/logic-cours
 - Graham Leach-Krouse and Jake Ehrlich, [The Carnap Book](https://carnap.io/book), online with [computer support](https://carnap.io/) for exercises (HTML; CC BY 4.0)
 - P. D. Magnus, [forall x](http://www.fecundity.com/logic/) (PDF; CC BY 4.0, open source) [GitHub source code](https://github.com/OpenLogicProject/forallx). This version is supported by [Carnap](http://carnap.io). 
 
-  Translations:
+  Translations of forall x:
   - Hungarian: [forall x: Pecs](https://github.com/bodri5/forallxPecs) (CC BY 4.0)
-  - Icelandic: [fyrir öll x](https://www.asgeirberg.org/fyrirollx/) (CC BY 4.0) 
   - Spanish: [paratodo x: Una Introducción a la Lógica Formal](https://scholarsarchive.library.albany.edu/cas_philosophy_scholar_books/4/) (CC BY-SA 3.0)
 
   Derivatives:
   - Tim Button, [forall x: Cambridge](http://www.homepages.ucl.ac.uk/~uctytbu/OERs.html) (CC BY 4.0) [GitHub source code](https://github.com/OpenLogicProject/forallx-cam)
+
+    Translations of forall x: Cambridge:
+    - Icelandic: [fyrir öll x](https://www.asgeirberg.org/fyrirollx/) (CC BY 4.0) 
 
     Derivatives based on forall x: Cambridge:
     - Antony Eagle, [forall x: Adelaide](https://antonyeagle.org/logic.html) (CC BY 4.0) [Github code](https://github.com/antonyeagle/forallx-adl)
@@ -31,11 +33,13 @@ Please see the [very useful review](https://dailynous.com/2023/07/10/logic-cours
       - Catrin Campbell-Moore, [forall x: Bristol](https://github.com/catrincm/forallx-bris) (CC BY-SA 4.0)
       - Colin Caret, [forall x: Utrecht](https://www.amazon.nl/-/en/Colin-R-Caret/dp/B0BS8R6MCS) (no download or source)
       - J. Dmitri Gallow, [forall x: The Pitt Edition](http://jdmitrigallow.com/teaching/logic19/text.pdf) (CC BY 4.0)
-      - Patrick Girard, Andrew Withy, Jeremy Seligman, [forall x: Auckland](https://github.com/jseligma/forallx-auckland) (CC By 4.0) (Significantly revised, combines elements of the Cambridge and Calgary versions and uses the truth trees of the UBC version for proofs. No modal logic or metatheory)
+      - Patrick Girard, Andrew Withy, Jeremy Seligman, [forall x: Auckland](https://github.com/jseligma/forallx-auckland) (CC By 4.0). Significantly revised, combines elements of the Cambridge and Calgary versions and uses the truth trees of the UBC version for proofs. No modal logic or metatheory.
       - Greg Johnson, [forall x: Mississippi State edition](https://github.com/loighic/forallx-msu) (CC BY 4.0)
-      - Davis Smith, [forall x: R^3](https://github.com/ProfDavisSmith/forallxR3) (CC BY 4.0; truth-functional logic only)
+      - Davis Smith, [forall x: R^3](https://github.com/ProfDavisSmith/forallxR3) (CC BY 4.0). Significantly revised for a 10-week quarter course.
       - Marcus Rossberg, [forall x: UConn](https://rossberg.philosophy.uconn.edu/forallx/) (CC BY 4.0; includes a chapter on non-classical logic but leaves out the chapters on metatheory and modal logic)
     - [Proof checker](https://proofs.openlogicproject.org/) for forall x: Cambridge and derivatives by Kevin Klement
+
+  Derivatives of forall x, continued:
   - Nathan Carter, [forall x in Lurch](http://web.bentley.edu/empl/c/ncarter/faxil/) (CC BY-SA 3.0; for use with the Lurch mathematics editor, which can check proofs!), [No source code] 
   - Edward Elliot, [forall x: Leeds](http://www.edwardjrelliott.com/uploads/7/4/4/7/74475147/forallx_leeds.pdf) (CC BY-SA 3.0; also includes chapters on probability theory), [Source code Zip](http://www.edwardjrelliott.com/uploads/7/4/4/7/74475147/v.1.3.2.7z)
   - Jonathan Jenkins Ichikawa, [forall x: UBC](http://jichikawa.net/forall-x-ubc-edition/), [GitHub source code](https://github.com/jonathanichikawa/for-all-x) (CC BY 4.0), includes trees in addition to natural deduction proofs
