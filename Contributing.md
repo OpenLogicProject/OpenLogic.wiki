@@ -22,6 +22,9 @@ Finding simple typos or grammatical errors are one simple thing you might find a
 
 We also want to make sure that terminology is uniform. E.g., we always want to call them "formulas", but some people want to call them "formulae" or even "wffs". So the [[Configuration File]] defines a "token" for this, and the source should always include `!!{formula}` (or `!!a{formula}` if you want the indefinite article, or `!!{formula}s` if you want the plural). In the [debug build](https://builds.openlogicproject.org/open-logic-debug.pdf) of `open-logic-debug.pdf` such tokens appear in green. If you find the word "formula" and it's not green, then the source code hasn't "tokened" it, and we should replace it with `!!{formula}`.
 
+There may be other possible improvements to the code, such as:
+- A reference to an item in an itemized list is hard-coded as, e.g., `(1)`, but should be coded as an automatic reference using `\cref`. 
+
 ## Fork and Pull
 
 We use the "fork & pull" model of contribution.  In order to use it, you will have to [[use Git|Git]] yourself. In this model of contribution, you work on your own copy of the OLP texts (your "fork").  Git helps you keep your fork synchronized with changes in the official OLP version, but allows you to add things or make changes.  When you're happy with your changes, you can send a "pull request", which essentially says "Hey, I've made some changes to a copy of your stuff, have a look, and incorporate those changes into your version if you like them". This makes it easy for the editors to maintain the integrity and quality of project, but also for contributors to add, change, and test content or code, and then nominate it for inclusion in the official repository of the Open Logic text.
